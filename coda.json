@@ -5,7 +5,7 @@
       "id": "P006",
       "data": "2026-12-12",
       "libro": "Home Assistant in pratica",
-      "approvato": false,
+      "approvato": true,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-10dic-lavatrice.jpg",
       "didascalia": "La lavatrice ha finito. Lo so senza andare a controllare. 🧺\n\nUna presa smart misura i consumi: quando scendono sotto i 5 watt per qualche minuto, Home Assistant mi manda una notifica sul telefono. Niente più bucato dimenticato nel cestello fino a sera.\n\nÈ una delle 50 automazioni pronte che ho raccolto in Home Assistant in pratica, pensate per la casa italiana. Link in bio.\n\nTu quale automazione usi di più? Scrivimela nei commenti 👇\n\n#homeassistant #domotica #smarthome #casaintelligente #automazioni #domoticafaidate #opensource #libri"
     },
@@ -13,7 +13,7 @@
       "id": "P002",
       "data": "2026-12-13",
       "libro": "Home Assistant Senza limiti",
-      "approvato": false,
+      "approvato": true,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-11dic-casa-abitata.jpg",
       "didascalia": "Parti per le feste? La casa può sembrare abitata. 🎄\n\nCon Home Assistant le luci si accendono e si spengono in stanze diverse, a orari che cambiano ogni sera, solo quando nessuno è in casa. Bastano il rilevamento di presenza (un sensore di movimento Zigbee come quello in foto) e un pizzico di casualità.\n\nUn ladro che osserva vede una casa viva, non un timer che scatta sempre alle 20:00.\n\nPresenza e sicurezza sono un capitolo di Home Assistant Senza limiti, link in bio.\n\n#homeassistant #domotica #sicurezzacasa #vacanze #natale #smarthome #casaintelligente #zigbee"
     }
