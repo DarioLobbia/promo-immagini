@@ -2,7 +2,7 @@
   "istruzioni": "Coda dei post. n8n manda l'anteprima su Telegram il giorno prima o il giorno stesso: Dario approva con ✅ o scarta con ❌. Il post esce all'ora indicata (ora di Roma). approvato=true qui vale come approvazione già data.",
   "post": [
     {
-      "id": "P006b",
+      "id": "P006c",
       "data": "2026-12-12",
       "libro": "Home Assistant in pratica",
       "approvato": false,
