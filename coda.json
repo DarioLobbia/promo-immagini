@@ -18,6 +18,78 @@
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-11dic-casa-abitata.jpg",
       "didascalia": "Parti per le feste? La casa può sembrare abitata. 🎄\n\nCon Home Assistant le luci si accendono e si spengono in stanze diverse, a orari che cambiano ogni sera, solo quando nessuno è in casa. Bastano il rilevamento di presenza (un sensore di movimento Zigbee come quello in foto) e un pizzico di casualità.\n\nUn ladro che osserva vede una casa viva, non un timer che scatta sempre alle 20:00.\n\nPresenza e sicurezza sono un capitolo di Home Assistant Senza limiti, link in bio.\n\nSu Amazon: amazon.it/dp/B0GP9Y3ZRX\n\n#homeassistant #domotica #sicurezzacasa #vacanze #natale #smarthome #casaintelligente #zigbee",
       "ora": "09:00"
+    },
+    {
+      "id": "P007",
+      "data": "2026-12-14",
+      "libro": "Home Assistant in pratica",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-14dic-corridoio-di-notte.jpg",
+      "didascalia": "Tre di notte, un bicchiere d'acqua, il corridoio buio. 🌙\n\nÈ la prima automazione di Home Assistant in pratica, e anche la più semplice: un sensore di movimento a batteria e una luce comandabile. Passi, la luce si accende. Te ne vai e, dopo due minuti dall'ultimo movimento, si spegne da sola. Niente torcia del telefono, niente luce dimenticata accesa fino al mattino.\n\nNel libro la costruisci passo passo con l'editor visuale, il codice YAML è facoltativo, poi passi alle altre 49 automazioni pensate per la casa italiana.\n\nHome Assistant in pratica: la Top 50 delle automazioni per la casa italiana.\n\nSu Amazon: amazon.it/dp/B0HTHG16SC\n\n#homeassistant #domotica #smarthome #casaintelligente #automazioni #zigbee #domoticafaidate",
+      "ora": "09:00"
+    },
+    {
+      "id": "P008",
+      "data": "2026-12-14",
+      "libro": "Il miracolo delle officine",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-14dic-miracolo-officine.jpg",
+      "didascalia": "«Il vero regalo di Natale non è ciò che troviamo sotto l'albero, ma ciò che scopriamo nel nostro cuore.» 🎄\n\nÈ la frase che apre Il miracolo delle officine. La storia comincia all'alba del 24 dicembre a Leinì, nel ristorante Alle Officine, ricavato da una vecchia officina meccanica: la neve cade, i tavoli sono già apparecchiati per il pranzo di Natale ed Elena è la prima ad arrivare, come sempre, a impastare il pane.\n\nUn racconto di Natale da leggere in una sera, con una tazza calda vicino.\n\nIl miracolo delle officine, una magia di Natale.\n\nSu Amazon: amazon.it/dp/B0FTZHHGNW\n\n#natale #raccontodinatale #libri #leggere #libridaleggere #regalidinatale #torino",
+      "ora": "18:30"
+    },
+    {
+      "id": "P009",
+      "data": "2026-12-15",
+      "libro": "La cucina toscana",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-15dic-panforte.jpg",
+      "didascalia": "Mille anni fa lo chiamavano \"pane speziato\" o \"pane natalizio\". 🍯\n\nIl Panforte è il dolce di Siena per eccellenza: mandorle, frutta candita, miele e spezie, una consistenza densa e un profumo che riempie la cucina. Nella versione Margherita, più delicata, si spolvera di zucchero a velo; la leggenda la lega alla visita della Regina Margherita a Siena nel 1879.\n\nUn consiglio dal libro: avvolto bene nella carta forno e poi nella pellicola, in un luogo fresco e asciutto, si conserva per settimane. Si può preparare adesso e portare in tavola a Natale.\n\nLa ricetta completa, con i Ricciarelli, è in La cucina toscana.\n\nSu Amazon: amazon.it/dp/B0FJYDD1X5\n\n#panforte #cucinatoscana #dolcidinatale #siena #ricettetradizionali #toscana #ricettedinatale",
+      "ora": "09:00"
+    },
+    {
+      "id": "P010",
+      "data": "2026-12-15",
+      "libro": "Vertenza Natale: il Polo Nord si astiene",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-15dic-vertenza-natale.jpg",
+      "didascalia": "1 dicembre, Polo Nord. I nastri trasportatori sono fermi, i forni per i biscotti spenti, le renne nel recinto. 🦌\n\nSul tavolo c'è una lettera su carta intestata: Nicola, \"già noto come Babbo Natale\", comunica la sua astensione da ogni attività operativa, a tempo indeterminato. Per le urgenze esistenziali, lasciare un messaggio dopo il segnale acustico interiore.\n\nAll'elfo Alabastro restano venticinque giorni e tre miliardi di unità da processare.\n\nVertenza Natale: il Polo Nord si astiene, una commedia natalizia per chi a dicembre ha bisogno di ridere.\n\nSu Amazon: amazon.it/dp/B0G7W6MYHC\n\n#natale #libridinatale #umorismo #babbonatale #libri #leggere #regalidinatale",
+      "ora": "18:30"
+    },
+    {
+      "id": "P011",
+      "data": "2026-12-16",
+      "libro": "Home Assistant per tutti (seconda edizione)",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-16dic-regalo-domotica.jpg",
+      "didascalia": "Hai un amico che passa le serate a configurare lampadine? 🎁\n\nLa seconda edizione di Home Assistant per tutti è un libro nuovo, non una ristampa: ogni capitolo è riscritto da capo su Home Assistant 2026.11, con le scritte esatte dell'interfaccia italiana. Dentro trovi il Marketplace, il catalogo della comunità che dalla 2026.11 è dentro Home Assistant, le automazioni scritte come frasi e la plancia che si costruisce quasi da sola. In appendice c'è anche una tabella con tutto quello che ha cambiato nome o posto.\n\nUn regalo per chi parte da zero e per chi ha già una casa smart.\n\nSe lo vuoi sotto l'albero, controlla sulla pagina la data di consegna del cartaceo.\n\nSu Amazon: amazon.it/dp/B0HTJ6CK81\n\n#homeassistant #domotica #regalidinatale #smarthome #casaintelligente #libri #ideeregalo",
+      "ora": "09:00"
+    },
+    {
+      "id": "P012",
+      "data": "2026-12-16",
+      "libro": "Il segreto della stella di Torino",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-16dic-stella-torino.jpg",
+      "didascalia": "Una pagina dal primo capitolo. ✨\n\nSettimo, un pomeriggio di dicembre. Nell'associazione \"Il Sorriso\" il termosifone borbotta, sui tavoli ci sono pennelli, tempere e qualche brillantino, e Debora, con il maglione con le renne, prepara una sorpresa per il Natale. Tra i bambini sta per arrivare Luca, dodici anni, appena trasferito e un po' timido.\n\nIl libro è dedicato \"a tutti i bambini che hanno paura di mostrarsi\". Un'altra magia di Natale, da leggere insieme ai più piccoli.\n\nIl segreto della stella di Torino.\n\nSu Amazon: amazon.it/dp/B0FXLLFQ5Y\n\n#natale #libriperragazzi #leggereinsieme #raccontodinatale #torino #libri #regalidinatale",
+      "ora": "18:30"
+    },
+    {
+      "id": "P013",
+      "data": "2026-12-17",
+      "libro": "Home Assistant e il risparmio energetico",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-17dic-consumi-fantasma.jpg",
+      "didascalia": "Quanto consuma la tua casa mentre dormi? 🔌\n\nÈ l'esperimento che apre la caccia ai consumi fantasma: guarda il consumo totale di notte, annota il numero, poi stacca un dispositivo alla volta (router, decoder, TV, caricabatterie) e guarda di quanto scende.\n\nNel libro Alessandra parte da 380 W di consumo notturno e scende a 180 W. Duecento watt in meno, tutte le notti: circa 1.750 kWh e 525 euro l'anno spesi per tenere accesi LED rossi e memorie di standby.\n\nCome misurarli e poi spegnerli in automatico con Home Assistant è in Home Assistant e il risparmio energetico.\n\nSu Amazon: amazon.it/dp/B0GG4PN6GF\n\n#homeassistant #risparmioenergetico #bolletta #domotica #smarthome #standby #casaintelligente",
+      "ora": "09:00"
+    },
+    {
+      "id": "P014",
+      "data": "2026-12-17",
+      "libro": "Intelligenza Artificiale per Tutti",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-17dic-regali-ai.jpg",
+      "didascalia": "Ancora senza idee per i regali? Prova questo esperimento da 2 minuti. 🎄\n\nScrivi su Google: \"cosa regalare a mia madre per i 70 anni\". Ottieni elenchi generici e pubblicità.\n\nOra scrivi al tuo assistente AI: \"Devo fare un regalo a mia madre per i suoi 70 anni. Le piacciono il giardinaggio, i gialli e la cucina tradizionale. Il budget è di 80 euro. Dammi 5 idee originali, spiegando in una riga perché potrebbero piacerle.\"\n\nNel primo caso hai una lista di link, nel secondo cinque idee pensate per lei. È la differenza tra cercare e parlare, ed è uno dei primi esperimenti di Intelligenza Artificiale per Tutti: una guida pratica agli strumenti AI gratuiti, per chi parte da zero.\n\nSu Amazon: amazon.it/dp/B0HV2B5SD2\n\n#intelligenzaartificiale #chatgpt #regalidinatale #ideeregalo #produttivita #tecnologia #libri",
+      "ora": "18:30"
     }
   ]
 }
