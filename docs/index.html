@@ -39,6 +39,7 @@
   .signup { background:var(--ink); color:#f4efe6; border-radius:14px; padding:38px; display:grid; grid-template-columns:1.2fr 1fr; gap:34px; }
   .signup h2 { color:#fff; }
   .signup ul { padding-left:20px; color:#d8d2c7; }
+  iframe.brevo { width:100%; height:470px; border:0; border-radius:10px; background:#f5f6fa; display:block; }
   form label { display:block; font-size:15px; margin:12px 0 6px; }
   form input[type=email], form input[type=text] { width:100%; padding:13px; border-radius:8px; border:0; font-size:17px; }
   form .check { display:flex; gap:10px; align-items:flex-start; font-size:14px; color:#d8d2c7; margin-top:14px; }
@@ -144,15 +145,10 @@
       </ul>
       <p style="color:#d8d2c7;font-size:15px">Poi ricevi una mail solo quando esce un libro nuovo o quando un ebook è gratis per qualche giorno. Niente altro, e ti cancelli con un clic.</p>
     </div>
-    <!-- Il modulo va collegato al servizio di newsletter: sostituire action con l'indirizzo che fornisce. -->
-    <form action="#" method="post" onsubmit="if(this.action.endsWith('#')){alert('Il modulo sarà attivo a breve.');return false;}">
-      <label for="nome">Nome</label>
-      <input id="nome" name="fields[name]" type="text" autocomplete="given-name">
-      <label for="email">Email</label>
-      <input id="email" name="fields[email]" type="email" required autocomplete="email">
-      <label class="check"><input type="checkbox" required> <span>Acconsento a ricevere le email di Dario Lobbia. Posso cancellarmi in ogni momento. <a href="#privacy" style="color:#f4c97a">Privacy</a></span></label>
-      <button class="btn" type="submit">Mandami il PDF</button>
-    </form>
+    <div>
+      <iframe class="brevo" src="https://ce1ea04d.sibforms.com/serve/MUIFAO2UtwLWGmBzUfPFQrSpJgUTA-po2j4uuP5-k2iqWLktIJONKafhJwKExVyub2Oj-Bv3zPFjE05Yun5MmRUPJJSKwi-8A13AyXPSNwDG9u5xf9HDAwkp5Lgyrn5gVnZ0qKYOgbz-4OdI_xPLqdRuorRIm2f4hG3_uAr01PeOBi5oQKyuLWdQrwXE26ldFXo5k2sqXMUZT3xEcg==" title="Iscrizione alla lista email" loading="lazy" scrolling="auto"></iframe>
+      <p style="font-size:14px;color:#d8d2c7;margin:8px 0 0">Il modulo non si vede? <a href="https://ce1ea04d.sibforms.com/serve/MUIFAO2UtwLWGmBzUfPFQrSpJgUTA-po2j4uuP5-k2iqWLktIJONKafhJwKExVyub2Oj-Bv3zPFjE05Yun5MmRUPJJSKwi-8A13AyXPSNwDG9u5xf9HDAwkp5Lgyrn5gVnZ0qKYOgbz-4OdI_xPLqdRuorRIm2f4hG3_uAr01PeOBi5oQKyuLWdQrwXE26ldFXo5k2sqXMUZT3xEcg==" style="color:#f4c97a" target="_blank" rel="noopener">Aprilo qui</a>.</p>
+    </div>
   </div>
 </div></section>
 
