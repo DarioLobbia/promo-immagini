@@ -2,13 +2,13 @@
   "istruzioni": "Coda dei post. n8n manda l'anteprima su Telegram il giorno prima o il giorno stesso: Dario approva con ✅ o scarta con ❌. Il post esce all'ora indicata (ora di Roma). approvato=true qui vale come approvazione già data.",
   "post": [
     {
-      "id": "P006d",
-      "data": "2026-12-12",
+      "id": "P006e",
+      "data": "2026-12-13",
       "libro": "Home Assistant in pratica",
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-10dic-lavatrice.jpg",
       "didascalia": "La lavatrice ha finito. Lo so senza andare a controllare. 🧺\n\nUna presa smart misura i consumi: quando scendono sotto i 5 watt per qualche minuto, Home Assistant mi manda una notifica sul telefono. Niente più bucato dimenticato nel cestello fino a sera.\n\nÈ una delle 50 automazioni pronte che ho raccolto in Home Assistant in pratica, pensate per la casa italiana. Link in bio.\n\nTu quale automazione usi di più? Scrivimela nei commenti 👇\n\nSu Amazon: amazon.it/dp/B0HTHG16SC\n\n#homeassistant #domotica #smarthome #casaintelligente #automazioni #domoticafaidate #opensource #libri",
-      "ora": "18:15"
+      "ora": "07:30"
     },
     {
       "id": "P002",
