@@ -18,4 +18,5 @@ Foto di stock (Pexels, Unsplash): nessuna usata finora. Quando se ne usa una, an
 
 ## Copertine (covers/)
 Copertine vere dei libri di Dario Lobbia, dal suo Google Drive o caricate da lui: L44 Home Assistant in pratica, L45 Home Assistant per tutti seconda edizione, L47 Intelligenza Artificiale per Tutti.
-L21 Il miracolo delle officine e L22 Il segreto della stella: copertine ricostruite da Claude (14 dic, su richiesta di Dario) con le illustrazioni di copertina di Dario dal Drive, titolo e nome autore; possono differire dalla copertina su Amazon.
+L21 Il miracolo delle officine: copertina vera inviata da Dario il 14 dic.
+L22 Il segreto della stella: copertina ricostruita da Claude (14 dic, su richiesta di Dario) con le illustrazioni di copertina di Dario dal Drive, titolo e nome autore; possono differire dalla copertina su Amazon.
