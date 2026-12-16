@@ -13,10 +13,18 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-16dic-regalo-domotica.jpg | albero di Natale di casa con il libro | foto di Dario Lobbia, uso proprio |
 | post-17dic-regali-ai.jpg | mobile accanto all'albero di Natale con il libro | foto di Dario Lobbia, uso proprio |
 | post-15dic-panforte.jpg, post-16dic-stella-torino.jpg, post-17dic-consumi-fantasma.jpg | formato "pagina del libro": pagina resa al computer con il testo vero del manoscritto | nessuna foto di terzi |
+| post-18dic-far-parlare-sistemi.jpg | scrivania con lampada e tazza, con il libro | Pexels 30149853, https://www.pexels.com/photo/cozy-workspace-with-laptop-and-coffee-mug-30149853/ |
+| post-18dic-luci-blu-neve.jpg | strada innevata di notte | Pexels 14892769, https://www.pexels.com/photo/street-in-snow-in-town-at-night-14892769/ |
+| post-19dic-balcone-tramonto.jpg | casa con balcone illuminato di notte | Pexels 35371210, https://www.pexels.com/photo/cozy-nighttime-home-with-glowing-christmas-lights-35371210/ |
+| post-20dic-ferro-fango.jpg | lettera manoscritta (virata seppia) | Pexels 37213006, https://www.pexels.com/photo/close-up-of-handwritten-text-on-vintage-paper-37213006/ |
+| post-21dic-castagne.jpg | castagne arrostite | Pexels 2054406, https://www.pexels.com/photo/brown-and-white-round-fruit-on-brown-round-tray-2054406/ |
+| post-21dic-miracolo-officine-vigilia.jpg | corona dell'Avvento e regali su tavolo, con il libro | Pexels 1746191, https://www.pexels.com/photo/unlighted-red-advent-candles-on-table-beside-green-gift-boxes-1746191/ |
+| post-19dic-zuppa-cioccolata.jpg, post-20dic-locale-cloud.jpg | formato "pagina del libro" con il testo vero del manoscritto | nessuna foto di terzi |
 
-Foto di stock (Pexels, Unsplash): nessuna usata finora. Quando se ne usa una, annotare qui URL della pagina, autore e licenza.
+Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
 ## Copertine (covers/)
 Copertine vere dei libri di Dario Lobbia, dal suo Google Drive o caricate da lui: L44 Home Assistant in pratica, L45 Home Assistant per tutti seconda edizione, L47 Intelligenza Artificiale per Tutti.
 L21 Il miracolo delle officine: copertina vera inviata da Dario il 14 dic.
+L46 Far parlare i sistemi: copertina vera, ritagliata dal PDF KDP sul Drive di Dario (16 dic).
 L22 Il segreto della stella: copertina ricostruita da Claude (14 dic, su richiesta di Dario) con le illustrazioni di copertina di Dario dal Drive, titolo e nome autore; possono differire dalla copertina su Amazon.

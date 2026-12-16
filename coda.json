@@ -90,6 +90,78 @@
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-17dic-regali-ai.jpg",
       "didascalia": "Ancora senza idee per i regali? Prova questo esperimento da 2 minuti. 🎄\n\nScrivi su Google: \"cosa regalare a mia madre per i 70 anni\". Ottieni elenchi generici e pubblicità.\n\nOra scrivi al tuo assistente AI: \"Devo fare un regalo a mia madre per i suoi 70 anni. Le piacciono il giardinaggio, i gialli e la cucina tradizionale. Il budget è di 80 euro. Dammi 5 idee originali, spiegando in una riga perché potrebbero piacerle.\"\n\nNel primo caso hai una lista di link, nel secondo cinque idee pensate per lei. È la differenza tra cercare e parlare, ed è uno dei primi esperimenti di Intelligenza Artificiale per Tutti: una guida pratica agli strumenti AI gratuiti, per chi parte da zero.\n\nSu Amazon: amazon.it/dp/B0HV2B5SD2\n\n#intelligenzaartificiale #chatgpt #regalidinatale #ideeregalo #produttivita #tecnologia #libri",
       "ora": "18:30"
+    },
+    {
+      "id": "P017",
+      "data": "2026-12-18",
+      "ora": "09:00",
+      "libro": "Far parlare i sistemi",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-18dic-far-parlare-sistemi.jpg",
+      "didascalia": "Hai mai chiesto all'AI uno script e ricevuto un romanzo che non funziona? 🤖\n\nIn Far parlare i sistemi parto proprio da qui: una richiesta vaga (\"aggiorna il gestionale quando la cella frigo è troppo calda\") e, in risposta, centoventi righe di Python ben scritte, con un percorso API inventato e \"troppo calda\" fissato a 25 gradi. In una cella frigorifera.\n\nLa lezione: l'AI non sbaglia quasi mai la sintassi, sbaglia quasi sempre le ipotesi. Per questo, prima del prompt, si compila la scheda del ponte, cinque domande:\n1. Input: da dove arrivano i dati, con un esempio reale\n2. Logica: quali regole, quali eccezioni\n3. Output: dove vanno i dati, con un esempio reale\n4. Vincoli: linguaggio, dove gira, cosa puoi installare\n5. Errori: cosa può andare storto e cosa deve succedere\n\nUn quarto d'ora di scheda fa la differenza tra uno script da buttare e uno che funziona al primo o al secondo tentativo.\n\nFar parlare i sistemi: guida pratica all'automazione, alle integrazioni e allo sviluppo assistito con l'AI.\n\nSu Amazon: amazon.it/dp/B0HV26ZY4M\n\n#intelligenzaartificiale #automazione #homeassistant #api #programmazione #python #domotica"
+    },
+    {
+      "id": "P018",
+      "data": "2026-12-18",
+      "ora": "18:30",
+      "libro": "Luci blu sulla neve",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-18dic-luci-blu-neve.jpg",
+      "didascalia": "Standby. La parola che ogni volontario conosce bene. 🚑\n\n\"L'attesa. Non sai se durerà cinque minuti o cinque ore, non sai se la prossima chiamata sarà una sciocchezza o qualcosa che ti porterai dietro per giorni. Semplicemente aspetti, pronto.\"\n\nLuci blu sulla neve comincia il 13 dicembre a Volpiano, con la prima neve dell'inverno e Marco, volontario della Croce Bianca con tremila turni sulle spalle. I personaggi sono inventati, ma le storie si ispirano alla realtà del soccorso: un libro per dire grazie a chi, anche sotto Natale, risponde quando qualcuno chiama.\n\nLuci blu sulla neve.\n\nSu Amazon: amazon.it/dp/B0G1C2S33G\n\n#crocebianca #volontariato #soccorso #natale #racconti #libri #piemonte"
+    },
+    {
+      "id": "P019",
+      "data": "2026-12-19",
+      "ora": "09:00",
+      "libro": "La corona e il mestolo",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-19dic-zuppa-cioccolata.jpg",
+      "didascalia": "Prima di chiamarsi cioccolata calda, a corte si chiamava zuppa di cioccolata. ☕\n\nFu durante il regno di Vittorio Amedeo II che Torino divenne la capitale europea del cioccolato. La zuppa di cioccolata era un rituale del mattino nelle stanze reali, servita in piccole tazze di porcellana bianca, con panna montata e una spolverata di cannella.\n\nNel libro c'è la ricetta: 100 g di fondente (almeno 70%), 500 ml di latte intero, 50 ml di panna fresca, un cucchiaio di zucchero di canna, un cucchiaino di farina per addensare e, come da gusto antico, un pizzico di cannella o di peperoncino.\n\nLa corona e il mestolo racconta la storia dei Savoia attraverso ciò che mettevano in tavola, dal Medioevo al 1946, con le ricette.\n\nSu Amazon: amazon.it/dp/B0FYGWSSNG\n\n#cioccolatacalda #torino #savoia #cucinapiemontese #storiadellacucina #ricettestoriche #libri"
+    },
+    {
+      "id": "P020",
+      "data": "2026-12-19",
+      "ora": "18:30",
+      "libro": "Home Assistant in pratica",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-19dic-balcone-tramonto.jpg",
+      "didascalia": "A dicembre alle sette di sera è buio da due ore. Il timer delle luci del balcone lo sa? 🎄\n\nIl timer meccanico si accende sempre alla stessa ora: a giugno in pieno sole, a dicembre al buio, e a ogni cambio d'ora qualcuno deve ricordarsi di girare la rotella. Il sole invece è puntuale, e Home Assistant sa a che ora tramonta a casa tua, ogni giorno dell'anno.\n\nLa scheda 5 di Home Assistant in pratica, \"Il balcone al tramonto\":\n• attivazione Sole, evento Tramonto, scostamento di 10 minuti\n• accendi le luci del balcone\n• aspetta la mezzanotte, poi spegni\nServe una presa smart per esterni (IP44 o superiore) oppure un modulo dietro l'interruttore. Perfetta per le luci di Natale.\n\nHome Assistant in pratica: la Top 50 delle automazioni per la casa italiana.\n\nSu Amazon: amazon.it/dp/B0HTHG16SC\n\n#homeassistant #domotica #lucidinatale #smarthome #casaintelligente #automazioni #domoticafaidate"
+    },
+    {
+      "id": "P021",
+      "data": "2026-12-20",
+      "ora": "09:00",
+      "libro": "Home Assistant Senza limiti",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-20dic-locale-cloud.jpg",
+      "didascalia": "Locale o cloud? Anna e Stefano ci hanno litigato per settimane. 🏠☁️\n\nAnna voleva che tutto funzionasse sempre, ovunque, senza complicazioni. Stefano voleva che i dati restassero in casa. Alla fine hanno trovato un compromesso: alcuni servizi cloud, alcuni locali, scelti dopo aver capito davvero rischi e benefici.\n\n\"Ho imparato che locale non è sempre meglio. E Anna ha imparato che cloud non è sempre peggio.\"\n\nÈ il capitolo 12 di Home Assistant Senza limiti, il secondo volume della serie: integrazioni, HACS, Node-RED, ESPHome e la scelta di dove far vivere i tuoi dati.\n\nE tu, da che parte stai? Scrivilo nei commenti.\n\nSu Amazon: amazon.it/dp/B0GP9Y3ZRX\n\n#homeassistant #domotica #smarthome #privacy #selfhosted #casaintelligente #domoticafaidate"
+    },
+    {
+      "id": "P022",
+      "data": "2026-12-20",
+      "ora": "18:30",
+      "libro": "Il ferro e il fango",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-20dic-ferro-fango.jpg",
+      "didascalia": "Firenze, 15 giugno 1869, via dell'Amorino. Un deputato del Regno viene aggredito. 📜\n\nSi chiamava Cristiano Lobbia, era di Asiago ed era stato uno dei Mille. Pochi giorni prima aveva denunciato lo scandalo della Regìa dei tabacchi. Dopo l'aggressione, invece di essere creduto, fu accusato di essersela inventata.\n\nIl ferro e il fango racconta la sua vita come un romanzo: l'Altopiano, la camicia rossa, il Parlamento, il processo. Io porto il suo cognome.\n\nSu Amazon: amazon.it/dp/B0GHS2HGTP\n\n#risorgimento #storiaitaliana #garibaldi #imille #asiago #firenze #romanzostorico"
+    },
+    {
+      "id": "P023",
+      "data": "2026-12-21",
+      "ora": "09:00",
+      "libro": "Il sapore dell'anima",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-21dic-castagne.jpg",
+      "didascalia": "«'un c'è oro più prezioso di una castagna sana. Questo è il nostro pane!» 🌰\n\nLo diceva il nonno, in Garfagnana. Le castagne si raccoglievano nel castagneto, si seccavano per settimane nel metato su un fuoco lento di legna di castagno e si macinavano al mulino ad acqua. Ne usciva una farina color avorio, dal profumo dolce, quasi di vaniglia. E con quella farina la mamma faceva il castagnaccio: farina di castagne, acqua, un pizzico di sale, uvetta, pinoli e a volte un po' di rosmarino.\n\nIl sapore dell'anima raccoglie le storie di terra e tradizione toscana che stanno dietro ai piatti. Non un manuale di cucina, ma un viaggio.\n\nSu Amazon: amazon.it/dp/B0FHW772DY\n\n#castagne #castagnaccio #garfagnana #toscana #cucinatoscana #tradizioni #libri"
+    },
+    {
+      "id": "P024",
+      "data": "2026-12-21",
+      "ora": "18:30",
+      "libro": "Il miracolo delle officine",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-21dic-miracolo-officine-vigilia.jpg",
+      "didascalia": "Mancano tre giorni a Natale. Chi lavora la Vigilia, mentre gli altri festeggiano? 🎄\n\nIl miracolo delle officine si svolge tutto il 24 dicembre, nel ristorante Alle Officine di Leinì. C'è Elena, che arriva sempre per prima a impastare il pane. E c'è Nicolò, arrivato a lavorare in cucina solo per quel giorno, in una città che non è la sua. Quando lei gli chiede perché, risponde:\n\n«Perché dove c'è un forno acceso e persone che cucinano con il cuore, lì c'è casa mia. Anche solo per un giorno.»\n\nUn racconto di Natale da leggere in una sera, o da regalare a chi passerà la Vigilia ai fornelli.\n\nSu Amazon: amazon.it/dp/B0FTZHHGNW\n\n#natale #raccontodinatale #vigiliadinatale #libri #leggere #regalidinatale #torino"
     }
   ]
 }
