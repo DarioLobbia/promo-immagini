@@ -1,0 +1,13 @@
+{
+  "istruzioni": "Coda delle pubblicazioni nei gruppi Facebook che aspettano l'ok di Dario. n8n (workflow Promo Libri) manda ogni voce nuova a @PromoLibriBot con i pulsanti Pubblica / No. Dario puo' anche rispondere al messaggio con il testo corretto. L'esito resta in n8n (staticData.global.gruppi); Claude lo legge e pubblica solo le voci approvate. Ogni id si usa una volta sola.",
+  "voci": [
+    {
+      "id": "G000",
+      "tipo": "prova",
+      "gruppo": "Nessuno (prova del sistema)",
+      "a_chi": "",
+      "link": "",
+      "testo": "Questo e' solo un messaggio di prova: non viene pubblicato niente. Premi un pulsante, oppure rispondi a questo messaggio con un testo qualsiasi, per verificare che l'approvazione funzioni."
+    }
+  ]
+}
