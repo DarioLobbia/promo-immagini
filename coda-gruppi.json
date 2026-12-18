@@ -8,6 +8,38 @@
       "a_chi": "",
       "link": "",
       "testo": "Questo e' solo un messaggio di prova: non viene pubblicato niente. Premi un pulsante, oppure rispondi a questo messaggio con un testo qualsiasi, per verificare che l'approvazione funzioni."
+    },
+    {
+      "id": "G001",
+      "tipo": "post (immagine da allegare tu: Immagini\\promo-libri\\2026-12-18-prima-di-aggiornare.jpg)",
+      "gruppo": "Home Assistant Italia Principianti",
+      "a_chi": "",
+      "link": "https://www.facebook.com/groups/4105659179665542/",
+      "testo": "Prima di premere \"Aggiorna\" su Home Assistant: tre controlli che mi hanno evitato più di una serata persa\n\nOgni mese arriva la versione nuova e la tentazione è premere subito. Io ormai faccio sempre queste tre cose prima, e ci vogliono cinque minuti.\n\n1) Un backup, copiato altrove\nNella finestra dell'aggiornamento c'è l'opzione per fare il backup prima: lasciala attiva. Ma se il backup resta solo sulla stessa scheda o sullo stesso disco, quando si rompe quello perdi tutto insieme. Scaricane una copia sul PC o su un disco esterno (o su Google Drive, se l'hai collegato).\n\n2) Le note di rilascio, ma solo una parte\nNon serve leggerle tutte. Cerca la sezione delle modifiche incompatibili (\"Backward-incompatible changes\") e guarda se c'è il nome di qualcosa che usi: la marca delle tue prese, l'integrazione del meteo, e così via. Se c'è, leggi cosa cambia: di solito basta una piccola modifica, ma è meglio saperlo prima.\n\n3) Le integrazioni prese da HACS\nSono fatte da appassionati, non dal team di Home Assistant, e a volte restano indietro. Apri HACS, aggiorna quelle che hanno un aggiornamento in sospeso e, se ne usi una importante, dai un'occhiata alla sua pagina per vedere se qualcuno segnala problemi con la versione nuova.\n\nUn consiglio in più: non c'è fretta. Aspettare qualche giorno, quando esce la prima correzione (la .1), è una scelta più che legittima. E mai aggiornare la sera prima di partire per le vacanze 😄\n\nVoi avete un rito prima degli aggiornamenti?"
+    },
+    {
+      "id": "G002",
+      "tipo": "commento al post",
+      "gruppo": "Home Assistant Italia Principianti",
+      "a_chi": "Luca Ferrato (monitor fai da te per la caldaia a pellet, oggi 15:16)",
+      "link": "https://www.facebook.com/groups/4105659179665542/",
+      "testo": "Bel progetto, e mi piace molto la scelta di osservare la caldaia senza comandarla: con le sicurezze di una caldaia è la cosa più sensata. Un'idea per il collaudo: prima di fidarti delle soglie, lascia girare il monitor qualche giorno solo registrando i valori, senza notifiche. Così vedi com'è un'accensione normale sulla tua caldaia e tari le soglie su quella. Facci sapere come va quando arrivano i pezzi!"
+    },
+    {
+      "id": "G003",
+      "tipo": "risposta al commento",
+      "gruppo": "la cucina Toscana a tavola (post Ribollita)",
+      "a_chi": "Sabrina Ermini: \"i piattellini si chiamano a Firenze\" (sotto il commento di Paola Farnocchia)",
+      "link": "https://www.facebook.com/groups/2117601801941024/posts/2977583322609530/",
+      "testo": "Non conoscevo questo nome, grazie Sabrina! In Toscana ogni paese ha il suo modo di chiamare le cose, ed è bello anche per questo."
+    },
+    {
+      "id": "G004",
+      "tipo": "risposta al commento",
+      "gruppo": "Leggere che passione (post sulla prima riga)",
+      "a_chi": "Andrea Daniel Gasperoni: \"Il dolore per una bestemmia udita in Chiesa la subii da ragazzino. Ma oggi ho una chiave di lettura metafisica diversa che mi tranquillizza, almeno credo.\"",
+      "link": "https://www.facebook.com/groups/117541475554686/posts/2152412225400924/",
+      "testo": "Grazie Andrea. È il bello di una prima riga: ognuno ci porta dentro qualcosa di suo, e a volte è un ricordo che pesa. Mi fa piacere che oggi tu la legga con più serenità."
     }
   ]
 }
