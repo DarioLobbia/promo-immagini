@@ -27,7 +27,7 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-24dic-regalo-ha.jpg | regali sotto l'albero, con il libro | Pexels 5913989, https://www.pexels.com/photo/christmas-presents-under-a-christmas-tree-5913989/ |
 | post-25dic-luci-blu-natale.jpg | tazza su coperta davanti alla finestra innevata, con il libro | Pexels 29784887, https://www.pexels.com/photo/cozy-coffee-cup-on-blanket-by-winter-window-29784887/ |
 | post-25dic-asiago-miele.jpg | tagliere di formaggi con miele | Pexels 4087618, https://www.pexels.com/photo/assorted-cheese-on-wooden-board-4087618/ |
-| post-22dic-ia-lezioni.jpg | formato "pagina del libro" con il testo vero del manoscritto (cap. 24) | nessuna foto di terzi |
+| post-22dic-ia-errore.jpg | dispositivi smart home (telecamera, hub, lampadina) | Pexels 30169978, https://www.pexels.com/photo/smart-home-devices-camera-speaker-lightbulb-30169978/ |
 
 Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
