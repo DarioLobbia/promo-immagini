@@ -20,6 +20,14 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-21dic-castagne.jpg | castagne arrostite | Pexels 2054406, https://www.pexels.com/photo/brown-and-white-round-fruit-on-brown-round-tray-2054406/ |
 | post-21dic-miracolo-officine-vigilia.jpg | corona dell'Avvento e regali su tavolo, con il libro | Pexels 1746191, https://www.pexels.com/photo/unlighted-red-advent-candles-on-table-beside-green-gift-boxes-1746191/ |
 | post-19dic-zuppa-cioccolata.jpg, post-20dic-locale-cloud.jpg | formato "pagina del libro" con il testo vero del manoscritto | nessuna foto di terzi |
+| post-22dic-vertenza-letterine.jpg | lettere e cartoline legate con lo spago | Pexels 1906606, https://www.pexels.com/photo/letter-envelopes-1906606/ |
+| post-23dic-lampadina-smart.jpg | lampadina accesa su base di legno | Pexels 1252807, https://www.pexels.com/photo/light-bulb-on-white-desk-turned-on-1252807/ |
+| post-23dic-crostini-neri.jpg | fette di pane tostato | Pexels 34739832, https://www.pexels.com/photo/close-up-of-toasted-slices-on-plate-34739832/ |
+| post-24dic-stella-vigilia.jpg | candela su tavolino con luci sfocate, con il libro | Pexels 29557144, https://www.pexels.com/photo/cozy-candle-with-festive-bokeh-lighting-29557144/ |
+| post-24dic-regalo-ha.jpg | regali sotto l'albero, con il libro | Pexels 5913989, https://www.pexels.com/photo/christmas-presents-under-a-christmas-tree-5913989/ |
+| post-25dic-luci-blu-natale.jpg | tazza su coperta davanti alla finestra innevata, con il libro | Pexels 29784887, https://www.pexels.com/photo/cozy-coffee-cup-on-blanket-by-winter-window-29784887/ |
+| post-25dic-asiago-miele.jpg | tagliere di formaggi con miele | Pexels 4087618, https://www.pexels.com/photo/assorted-cheese-on-wooden-board-4087618/ |
+| post-22dic-ia-lezioni.jpg | formato "pagina del libro" con il testo vero del manoscritto (cap. 24) | nessuna foto di terzi |
 
 Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
@@ -28,3 +36,4 @@ Copertine vere dei libri di Dario Lobbia, dal suo Google Drive o caricate da lui
 L21 Il miracolo delle officine: copertina vera inviata da Dario il 14 dic.
 L46 Far parlare i sistemi: copertina vera, ritagliata dal PDF KDP sul Drive di Dario (16 dic).
 L22 Il segreto della stella: copertina ricostruita da Claude (14 dic, su richiesta di Dario) con le illustrazioni di copertina di Dario dal Drive, titolo e nome autore; possono differire dalla copertina su Amazon.
+L23 Luci blu sulla neve: copertina ricostruita da Claude (20 dic) con l'illustrazione di copertina di Dario dal Drive (solo la parte con l'ambulanza), titolo e nome autore; può differire dalla copertina su Amazon.
