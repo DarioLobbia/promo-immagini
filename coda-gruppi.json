@@ -1,69 +1,93 @@
 {
-  "istruzioni": "Coda delle pubblicazioni nei gruppi Facebook che aspettano l'ok di Dario. n8n (workflow Promo Libri) manda ogni voce nuova a @PromoLibriBot con i pulsanti Pubblica / No. Dario puo' anche rispondere al messaggio con il testo corretto. L'esito resta in n8n (staticData.global.gruppi); Claude lo legge e pubblica solo le voci approvate. Ogni id si usa una volta sola.",
-  "voci": [
-    {
-      "id": "G000",
-      "tipo": "prova",
-      "gruppo": "Nessuno (prova del sistema)",
-      "a_chi": "",
-      "link": "",
-      "testo": "Questo e' solo un messaggio di prova: non viene pubblicato niente. Premi un pulsante, oppure rispondi a questo messaggio con un testo qualsiasi, per verificare che l'approvazione funzioni."
-    },
-    {
-      "id": "G001",
-      "tipo": "post (immagine da allegare tu: Immagini\\promo-libri\\2026-12-18-prima-di-aggiornare.jpg)",
-      "gruppo": "Home Assistant Italia Principianti",
-      "a_chi": "",
-      "link": "https://www.facebook.com/groups/4105659179665542/",
-      "testo": "Prima di premere \"Aggiorna\" su Home Assistant: tre controlli che mi hanno evitato più di una serata persa\n\nOgni mese arriva la versione nuova e la tentazione è premere subito. Io ormai faccio sempre queste tre cose prima, e ci vogliono cinque minuti.\n\n1) Un backup, copiato altrove\nNella finestra dell'aggiornamento c'è l'opzione per fare il backup prima: lasciala attiva. Ma se il backup resta solo sulla stessa scheda o sullo stesso disco, quando si rompe quello perdi tutto insieme. Scaricane una copia sul PC o su un disco esterno (o su Google Drive, se l'hai collegato).\n\n2) Le note di rilascio, ma solo una parte\nNon serve leggerle tutte. Cerca la sezione delle modifiche incompatibili (\"Backward-incompatible changes\") e guarda se c'è il nome di qualcosa che usi: la marca delle tue prese, l'integrazione del meteo, e così via. Se c'è, leggi cosa cambia: di solito basta una piccola modifica, ma è meglio saperlo prima.\n\n3) Le integrazioni prese da HACS\nSono fatte da appassionati, non dal team di Home Assistant, e a volte restano indietro. Apri HACS, aggiorna quelle che hanno un aggiornamento in sospeso e, se ne usi una importante, dai un'occhiata alla sua pagina per vedere se qualcuno segnala problemi con la versione nuova.\n\nUn consiglio in più: non c'è fretta. Aspettare qualche giorno, quando esce la prima correzione (la .1), è una scelta più che legittima. E mai aggiornare la sera prima di partire per le vacanze 😄\n\nVoi avete un rito prima degli aggiornamenti?"
-    },
-    {
-      "id": "G002",
-      "tipo": "commento al post",
-      "gruppo": "Home Assistant Italia Principianti",
-      "a_chi": "Luca Ferrato (monitor fai da te per la caldaia a pellet, oggi 15:16)",
-      "link": "https://www.facebook.com/groups/4105659179665542/",
-      "testo": "Bel progetto, e mi piace molto la scelta di osservare la caldaia senza comandarla: con le sicurezze di una caldaia è la cosa più sensata. Un'idea per il collaudo: prima di fidarti delle soglie, lascia girare il monitor qualche giorno solo registrando i valori, senza notifiche. Così vedi com'è un'accensione normale sulla tua caldaia e tari le soglie su quella. Facci sapere come va quando arrivano i pezzi!"
-    },
-    {
-      "id": "G003",
-      "tipo": "risposta al commento",
-      "gruppo": "la cucina Toscana a tavola (post Ribollita)",
-      "a_chi": "Sabrina Ermini: \"i piattellini si chiamano a Firenze\" (sotto il commento di Paola Farnocchia)",
-      "link": "https://www.facebook.com/groups/2117601801941024/posts/2977583322609530/",
-      "testo": "Non conoscevo questo nome, grazie Sabrina! In Toscana ogni paese ha il suo modo di chiamare le cose, ed è bello anche per questo."
-    },
-    {
-      "id": "G004",
-      "tipo": "risposta al commento",
-      "gruppo": "Leggere che passione (post sulla prima riga)",
-      "a_chi": "Andrea Daniel Gasperoni: \"Il dolore per una bestemmia udita in Chiesa la subii da ragazzino. Ma oggi ho una chiave di lettura metafisica diversa che mi tranquillizza, almeno credo.\"",
-      "link": "https://www.facebook.com/groups/117541475554686/posts/2152412225400924/",
-      "testo": "Grazie Andrea. È il bello di una prima riga: ognuno ci porta dentro qualcosa di suo, e a volte è un ricordo che pesa. Mi fa piacere che oggi tu la legga con più serenità."
-    },
-    {
-      "id": "G005",
-      "tipo": "post (immagine da allegare tu: Immagini\\promo-libri\\2026-12-19-fagioli-interi.jpg)",
-      "gruppo": "I trucchi della nonna in cucina (iscrizione fatta oggi)",
-      "a_chi": "",
-      "link": "https://www.facebook.com/groups/1131817418057636/",
-      "testo": "Il trucco per i fagioli che non si rompono\n\nChi cuoce i fagioli secchi lo sa: metà vengono perfetti, l'altra metà si spaccano e la buccia se ne va per conto suo. La tradizione toscana ha poche regole, ma precise.\n\n🫘 Ammollo lungo: almeno 12 ore in acqua fredda abbondante. Poi si butta l'acqua e si sciacquano.\n🔥 Fuoco bassissimo: l'acqua non deve mai bollire forte, deve appena \"sorridere\", con qualche bollicina ogni tanto. È il bollore forte che li fa scoppiare.\n💧 Durante la cottura mai acqua fredda: se serve aggiungerne, che sia già calda. Lo sbalzo di temperatura spacca la buccia.\n🥄 Niente cucchiaio: non si girano. Se proprio vuoi muoverli, scuoti piano la pentola.\n🧂 Il sale solo alla fine.\n⏳ Si lasciano intiepidire nella loro acqua: così restano interi e morbidi.\n\nNella pentola, due spicchi d'aglio in camicia e qualche foglia di salvia. Il tempo dipende dal fagiolo, di solito tra un'ora e mezza e due ore: si assaggiano, e quando sono cremosi dentro sono pronti. Poi basta un filo d'olio buono e una macinata di pepe.\n\nVoi avete un trucco di famiglia per i fagioli?"
-    },
-    {
-      "id": "G006",
-      "tipo": "risposta al commento",
-      "gruppo": "Leggere che passione (post sulla prima riga)",
-      "a_chi": "Valeria Viramo: \"Fai bene a creare il contrasto. Io torno sempre a rileggere le prime righe dopo qualche capitolo perché me le scordo, ma così credo sia difficile.\"",
-      "link": "https://www.facebook.com/groups/117541475554686/posts/2152412225400924/",
-      "testo": "Che bella abitudine, Valeria, tornare all'inizio dopo qualche capitolo. Spesso la prima riga si capisce davvero solo lì, quando sai già dove ti porta la storia."
-    },
-    {
-      "id": "G007",
-      "tipo": "post per DOMANI 20/12 verso le 13:30 (immagine da allegare tu: Immagini\\promo-libri\\2026-12-20-email-difficile-ia.jpg)",
-      "gruppo": "Intelligenza Artificiale AI e ChatGPT Community Italia (47.000 membri, iscrizione fatta oggi; vietata ogni pubblicità: niente libri)",
-      "a_chi": "",
-      "link": "https://www.facebook.com/groups/1614848349007261/",
-      "testo": "Il trucco del ruolo per scrivere un'email difficile con l'IA (ChatGPT, Claude, Gemini: funziona con tutti)\n\nDisdire un contratto, rispondere a un cliente arrabbiato, dire di no a un parente: sono le email che rimandiamo di più. Il trucco che funziona meglio non è chiedere \"scrivimi un'email\", ma dare all'IA un ruolo e un contesto.\n\nUn esempio di richiesta:\n\"Sei un consulente esperto di comunicazione. Devo scrivere al mio fornitore di internet per disdire il contratto. Sono cliente da sei anni, il servizio è peggiorato, non voglio polemiche ma la disdetta deve essere chiara. Scrivi un'email cortese e ferma, al massimo dieci righe. Prima di scriverla, fammi le domande che ti servono.\"\n\nPerché funziona:\n1) Il ruolo cambia il tono: un \"consulente di comunicazione\" scrive in modo diverso da un \"avvocato\" o da un \"amico\".\n2) Il contesto evita le frasi fatte: chi sei, a chi scrivi, cosa vuoi ottenere e cosa vuoi evitare.\n3) \"Fammi le domande che ti servono\" è la parte più utile: invece di inventare, l'IA ti chiede i dettagli che mancano (numero di contratto, date, tono).\n\nUn'ultima cosa: rileggila sempre e mettici del tuo. L'IA scrive la prima bozza, ma la firma resta la tua.\n\nVoi che ruolo date all'IA quando dovete scrivere qualcosa di delicato?"
-    }
-  ]
+ "istruzioni": "Coda delle pubblicazioni nei gruppi Facebook che aspettano l'ok di Dario. n8n (workflow Promo Libri) manda ogni voce nuova a @PromoLibriBot con i pulsanti Pubblica / No. Dario puo' anche rispondere al messaggio con il testo corretto. L'esito resta in n8n (staticData.global.gruppi); Claude lo legge e pubblica solo le voci approvate. Ogni id si usa una volta sola.",
+ "voci": [
+  {
+   "id": "G000",
+   "tipo": "prova",
+   "gruppo": "Nessuno (prova del sistema)",
+   "a_chi": "",
+   "link": "",
+   "testo": "Questo e' solo un messaggio di prova: non viene pubblicato niente. Premi un pulsante, oppure rispondi a questo messaggio con un testo qualsiasi, per verificare che l'approvazione funzioni."
+  },
+  {
+   "id": "G001",
+   "tipo": "post (immagine da allegare tu: Immagini\\promo-libri\\2026-12-18-prima-di-aggiornare.jpg)",
+   "gruppo": "Home Assistant Italia Principianti",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/4105659179665542/",
+   "testo": "Prima di premere \"Aggiorna\" su Home Assistant: tre controlli che mi hanno evitato più di una serata persa\n\nOgni mese arriva la versione nuova e la tentazione è premere subito. Io ormai faccio sempre queste tre cose prima, e ci vogliono cinque minuti.\n\n1) Un backup, copiato altrove\nNella finestra dell'aggiornamento c'è l'opzione per fare il backup prima: lasciala attiva. Ma se il backup resta solo sulla stessa scheda o sullo stesso disco, quando si rompe quello perdi tutto insieme. Scaricane una copia sul PC o su un disco esterno (o su Google Drive, se l'hai collegato).\n\n2) Le note di rilascio, ma solo una parte\nNon serve leggerle tutte. Cerca la sezione delle modifiche incompatibili (\"Backward-incompatible changes\") e guarda se c'è il nome di qualcosa che usi: la marca delle tue prese, l'integrazione del meteo, e così via. Se c'è, leggi cosa cambia: di solito basta una piccola modifica, ma è meglio saperlo prima.\n\n3) Le integrazioni prese da HACS\nSono fatte da appassionati, non dal team di Home Assistant, e a volte restano indietro. Apri HACS, aggiorna quelle che hanno un aggiornamento in sospeso e, se ne usi una importante, dai un'occhiata alla sua pagina per vedere se qualcuno segnala problemi con la versione nuova.\n\nUn consiglio in più: non c'è fretta. Aspettare qualche giorno, quando esce la prima correzione (la .1), è una scelta più che legittima. E mai aggiornare la sera prima di partire per le vacanze 😄\n\nVoi avete un rito prima degli aggiornamenti?"
+  },
+  {
+   "id": "G002",
+   "tipo": "commento al post",
+   "gruppo": "Home Assistant Italia Principianti",
+   "a_chi": "Luca Ferrato (monitor fai da te per la caldaia a pellet, oggi 15:16)",
+   "link": "https://www.facebook.com/groups/4105659179665542/",
+   "testo": "Bel progetto, e mi piace molto la scelta di osservare la caldaia senza comandarla: con le sicurezze di una caldaia è la cosa più sensata. Un'idea per il collaudo: prima di fidarti delle soglie, lascia girare il monitor qualche giorno solo registrando i valori, senza notifiche. Così vedi com'è un'accensione normale sulla tua caldaia e tari le soglie su quella. Facci sapere come va quando arrivano i pezzi!"
+  },
+  {
+   "id": "G003",
+   "tipo": "risposta al commento",
+   "gruppo": "la cucina Toscana a tavola (post Ribollita)",
+   "a_chi": "Sabrina Ermini: \"i piattellini si chiamano a Firenze\" (sotto il commento di Paola Farnocchia)",
+   "link": "https://www.facebook.com/groups/2117601801941024/posts/2977583322609530/",
+   "testo": "Non conoscevo questo nome, grazie Sabrina! In Toscana ogni paese ha il suo modo di chiamare le cose, ed è bello anche per questo."
+  },
+  {
+   "id": "G004",
+   "tipo": "risposta al commento",
+   "gruppo": "Leggere che passione (post sulla prima riga)",
+   "a_chi": "Andrea Daniel Gasperoni: \"Il dolore per una bestemmia udita in Chiesa la subii da ragazzino. Ma oggi ho una chiave di lettura metafisica diversa che mi tranquillizza, almeno credo.\"",
+   "link": "https://www.facebook.com/groups/117541475554686/posts/2152412225400924/",
+   "testo": "Grazie Andrea. È il bello di una prima riga: ognuno ci porta dentro qualcosa di suo, e a volte è un ricordo che pesa. Mi fa piacere che oggi tu la legga con più serenità."
+  },
+  {
+   "id": "G005",
+   "tipo": "post (immagine da allegare tu: Immagini\\promo-libri\\2026-12-19-fagioli-interi.jpg)",
+   "gruppo": "I trucchi della nonna in cucina (iscrizione fatta oggi)",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/1131817418057636/",
+   "testo": "Il trucco per i fagioli che non si rompono\n\nChi cuoce i fagioli secchi lo sa: metà vengono perfetti, l'altra metà si spaccano e la buccia se ne va per conto suo. La tradizione toscana ha poche regole, ma precise.\n\n🫘 Ammollo lungo: almeno 12 ore in acqua fredda abbondante. Poi si butta l'acqua e si sciacquano.\n🔥 Fuoco bassissimo: l'acqua non deve mai bollire forte, deve appena \"sorridere\", con qualche bollicina ogni tanto. È il bollore forte che li fa scoppiare.\n💧 Durante la cottura mai acqua fredda: se serve aggiungerne, che sia già calda. Lo sbalzo di temperatura spacca la buccia.\n🥄 Niente cucchiaio: non si girano. Se proprio vuoi muoverli, scuoti piano la pentola.\n🧂 Il sale solo alla fine.\n⏳ Si lasciano intiepidire nella loro acqua: così restano interi e morbidi.\n\nNella pentola, due spicchi d'aglio in camicia e qualche foglia di salvia. Il tempo dipende dal fagiolo, di solito tra un'ora e mezza e due ore: si assaggiano, e quando sono cremosi dentro sono pronti. Poi basta un filo d'olio buono e una macinata di pepe.\n\nVoi avete un trucco di famiglia per i fagioli?"
+  },
+  {
+   "id": "G006",
+   "tipo": "risposta al commento",
+   "gruppo": "Leggere che passione (post sulla prima riga)",
+   "a_chi": "Valeria Viramo: \"Fai bene a creare il contrasto. Io torno sempre a rileggere le prime righe dopo qualche capitolo perché me le scordo, ma così credo sia difficile.\"",
+   "link": "https://www.facebook.com/groups/117541475554686/posts/2152412225400924/",
+   "testo": "Che bella abitudine, Valeria, tornare all'inizio dopo qualche capitolo. Spesso la prima riga si capisce davvero solo lì, quando sai già dove ti porta la storia."
+  },
+  {
+   "id": "G007",
+   "tipo": "post per DOMANI 20/12 verso le 13:30 (immagine da allegare tu: Immagini\\promo-libri\\2026-12-20-email-difficile-ia.jpg)",
+   "gruppo": "Intelligenza Artificiale AI e ChatGPT Community Italia (47.000 membri, iscrizione fatta oggi; vietata ogni pubblicità: niente libri)",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/1614848349007261/",
+   "testo": "Il trucco del ruolo per scrivere un'email difficile con l'IA (ChatGPT, Claude, Gemini: funziona con tutti)\n\nDisdire un contratto, rispondere a un cliente arrabbiato, dire di no a un parente: sono le email che rimandiamo di più. Il trucco che funziona meglio non è chiedere \"scrivimi un'email\", ma dare all'IA un ruolo e un contesto.\n\nUn esempio di richiesta:\n\"Sei un consulente esperto di comunicazione. Devo scrivere al mio fornitore di internet per disdire il contratto. Sono cliente da sei anni, il servizio è peggiorato, non voglio polemiche ma la disdetta deve essere chiara. Scrivi un'email cortese e ferma, al massimo dieci righe. Prima di scriverla, fammi le domande che ti servono.\"\n\nPerché funziona:\n1) Il ruolo cambia il tono: un \"consulente di comunicazione\" scrive in modo diverso da un \"avvocato\" o da un \"amico\".\n2) Il contesto evita le frasi fatte: chi sei, a chi scrivi, cosa vuoi ottenere e cosa vuoi evitare.\n3) \"Fammi le domande che ti servono\" è la parte più utile: invece di inventare, l'IA ti chiede i dettagli che mancano (numero di contratto, date, tono).\n\nUn'ultima cosa: rileggila sempre e mettici del tuo. L'IA scrive la prima bozza, ma la firma resta la tua.\n\nVoi che ruolo date all'IA quando dovete scrivere qualcosa di delicato?"
+  },
+  {
+   "id": "G008",
+   "tipo": "post per DOMANI 21/12 verso le 10:30 (immagine da allegare tu: Immagini\\promo-libri\\2026-12-21-cappello-lobbia.jpg)",
+   "gruppo": "Rivista Storica Italiana (15.000 membri, nessuna regola; primo post, libri NON nominati)",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/873225749396299/",
+   "testo": "Da dove viene il \"cappello alla Lobbia\"?\n\nMolti lo hanno sentito nominare: il cappello di feltro con la piega in mezzo alla calotta. Il nome viene da un fatto vero della Firenze capitale.\n\nCristiano Lobbia (1826-1876), ingegnere di Asiago, era stato uno dei Mille con Garibaldi e poi deputato. Nel giugno 1869 denunciò alla Camera lo scandalo della Regìa dei tabacchi. Pochi giorni dopo, la sera del 15 giugno 1869, fu aggredito a Firenze in via dell'Amorino, e il suo cappello rimase ammaccato dal colpo.\n\nIl seguito fu quasi peggio dell'aggressione: invece di trovare i colpevoli, fu Lobbia a essere accusato di essersi inventato tutto. Intanto, si racconta, i cappellai fiorentini misero in vetrina cappelli con la stessa ammaccatura, e la moda prese il suo nome. Il nome è arrivato fino a noi, la storia molto meno.\n\nIo porto il suo stesso cognome, e in famiglia questa vicenda si racconta da sempre: per questo sono curioso di sapere quanti la conoscono.\n\nVoi l'avevate mai sentita? E conoscete altri oggetti di uso comune che devono il nome a un fatto di cronaca?"
+  },
+  {
+   "id": "G009",
+   "tipo": "post per DOMANI 21/12 alle 13:30, lancio libro HA e IA post 1 (immagine: Immagini\\promo-libri\\2026-12-21-due-assistenti.jpg)",
+   "gruppo": "Home Assistant Italia (solo aiuto, libro NON nominato: la menzione settimanale resta libera)",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/147299622598134/",
+   "testo": "IA collegata ad Assist: perché conviene avere due assistenti e non uno\n\nDa quando si può mettere ChatGPT, Claude o Gemini dietro ad Assist, vedo tanti che ne configurano uno solo, con tutti i poteri. Funziona benissimo, finché non sbaglia. E un'IA non sbaglia come un vecchio programma: non va in errore, fa con sicurezza la cosa sbagliata.\n\nIo ho fatto così:\n1) Un assistente per tutti i giorni, quello dei satelliti vocali e della famiglia, con il solo Controllo dispositivi. Vede e comanda solo le entità esposte.\n2) Un secondo assistente da amministratore, che uso solo io dal browser. Solo lì l'IA può leggere registri e tracce, rinominare entità, toccare la configurazione.\n3) Esporre poco: luci e prese sì, cancello e serrature no. Accendere per errore una luce è innocuo, aprire per errore il cancello no.\n\nUn dettaglio che fa perdere ore: un satellite vocale non è collegato a nessun utente. Se il suo assistente ha anche gli strumenti da amministratore, ogni comando dal satellite fallisce, perfino \"accendi la luce\".\n\nE prima di dare qualunque potere, un backup. All'inizio ho lasciato l'IA una settimana in sola lettura: ho trovato più errori di configurazione in quei giorni che in un anno.\n\nSono appunti che ho raccolto in questi mesi mentre scrivevo una guida sull'argomento. Se a qualcuno servono i passaggi precisi, chiedete pure qui sotto."
+  },
+  {
+   "id": "G010",
+   "tipo": "post per DOMANI 21/12 sera verso le 20:30 (solo testo, discussione)",
+   "gruppo": "Leggere che passione (nessuna regola; libri NON nominati)",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/117541475554686/",
+   "testo": "Ci sono libri che a dicembre tornano sul comodino da soli.\n\nIl classico è il Canto di Natale di Dickens: lo conosciamo quasi a memoria, eppure a rileggerlo si trova sempre una frase che l'anno prima era sfuggita. Ma sono curioso di sapere cosa leggete voi.\n\nQual è la storia di Natale (un racconto, un romanzo, anche una fiaba letta da bambini) che rileggete ogni anno, o che vorreste far leggere a qualcuno?\n\nRaccolgo i titoli in un commento qui sotto, così chi cerca una lettura per le feste trova una lista fatta da lettori veri."
+  }
+ ]
 }
