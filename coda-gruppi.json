@@ -128,6 +128,14 @@
    "a_chi": "Cristiano Federico: \"interessante, puoi approfondire?\"",
    "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
    "testo": "Certo! In breve, con Home Assistant 2026.12:\n1) Nell'integrazione dell'IA (Anthropic, OpenAI o quella che usi) premi \"Aggiungi agente di conversazione\" e ne crei due. Al primo lasci solo gli strumenti \"Controllo dispositivi\". Al secondo dai anche quelli di amministrazione (\"Home Assistant\").\n2) In Impostazioni > Assistenti vocali crei due assistenti, ognuno con il suo agente. Quello \"famiglia\" lo assegni ai satelliti; quello da amministratore lo usi solo tu, dal browser o dall'app.\n3) La scheda \"Esponi\" è una sola e vale per tutti e due: lì scegli le entità una per una, partendo da poche. Il set di amministrazione invece vede tutto, ed è proprio per questo che va tenuto lontano dai satelliti.\nC'è una parte che ti interessa di più? Voce, sicurezza o costi?"
+  },
+  {
+   "id": "G016",
+   "tipo": "risposta a un commento (post \"due assistenti\")",
+   "gruppo": "Home Assistant Italia",
+   "a_chi": "Andrea Carraro: \"Ma quando qualcosa cambierà... e l'AI cambia piano, non fosse più gratuita o altro... Sarai in grado di intervenire e sistemare?\"",
+   "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
+   "testo": "Domanda giustissima, ed è il motivo per cui l'ho impostata così. I comandi di tutti i giorni (luci, prese, scene) li gestisce Home Assistant in locale, senza IA: se domani l'IA smette di rispondere, perché finisce il credito o cambia il piano, \"accendi la luce\" continua a funzionare. L'IA è un di più per le richieste più libere, non la base della casa. E se un giorno il servizio non mi conviene più, cambio l'agente (un altro servizio o un modello in locale come Ollama) senza rifare le automazioni."
   }
  ]
 }
