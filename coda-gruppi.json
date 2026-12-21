@@ -120,6 +120,14 @@
    "a_chi": "",
    "link": "https://www.facebook.com/groups/kndle.unlimited.libri.gratuiti/",
    "testo": "Regalo tecnologico sotto l'albero? Un consiglio da chi ci è passato.\n\nSe a Natale arriva un mini PC, un Raspberry o una lampadina smart e state pensando di provare Home Assistant, partite da una sola stanza e da una sola automazione che vi semplifica davvero la vita. Per esempio la luce dell'ingresso che si accende quando rientrate col buio. Quando quella funziona da una settimana senza sorprese, passate alla successiva. È il modo più sicuro per non mollare a gennaio.\n\nPer chi legge con Kindle Unlimited: la mia serie su Home Assistant è pensata proprio così, un passo alla volta e senza linguaggio da tecnici. Nella serie è appena uscito anche un volume nuovo, per chi vuole collegare un'intelligenza artificiale alla casa (Claude, ChatGPT, assistenti vocali).\n\nSe a qualcuno servono i link, li metto nei commenti."
+  },
+  {
+   "id": "G015",
+   "tipo": "risposta a un commento, VERSIONE CORRETTA che sostituisce G012 (scarta G012)",
+   "gruppo": "Home Assistant Italia",
+   "a_chi": "Cristiano Federico: \"interessante, puoi approfondire?\"",
+   "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
+   "testo": "Certo! In breve, con Home Assistant 2026.12:\n1) Nell'integrazione dell'IA (Anthropic, OpenAI o quella che usi) premi \"Aggiungi agente di conversazione\" e ne crei due. Al primo lasci solo gli strumenti \"Controllo dispositivi\". Al secondo dai anche quelli di amministrazione (\"Home Assistant\").\n2) In Impostazioni > Assistenti vocali crei due assistenti, ognuno con il suo agente. Quello \"famiglia\" lo assegni ai satelliti; quello da amministratore lo usi solo tu, dal browser o dall'app.\n3) La scheda \"Esponi\" è una sola e vale per tutti e due: lì scegli le entità una per una, partendo da poche. Il set di amministrazione invece vede tutto, ed è proprio per questo che va tenuto lontano dai satelliti.\nC'è una parte che ti interessa di più? Voce, sicurezza o costi?"
   }
  ]
 }
