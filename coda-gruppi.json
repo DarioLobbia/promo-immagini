@@ -88,6 +88,22 @@
    "a_chi": "",
    "link": "https://www.facebook.com/groups/117541475554686/",
    "testo": "Ci sono libri che a dicembre tornano sul comodino da soli.\n\nIl classico è il Canto di Natale di Dickens: lo conosciamo quasi a memoria, eppure a rileggerlo si trova sempre una frase che l'anno prima era sfuggita. Ma sono curioso di sapere cosa leggete voi.\n\nQual è la storia di Natale (un racconto, un romanzo, anche una fiaba letta da bambini) che rileggete ogni anno, o che vorreste far leggere a qualcuno?\n\nRaccolgo i titoli in un commento qui sotto, così chi cerca una lettura per le feste trova una lista fatta da lettori veri."
+  },
+  {
+   "id": "G011",
+   "tipo": "risposta a un commento (post \"due assistenti\" di oggi)",
+   "gruppo": "Home Assistant Italia",
+   "a_chi": "Simone Esposito: \"Che errori hai trovato, se poi funzionava?\"",
+   "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
+   "testo": "Funzionava, ma non era pulito. Guardando la casa \"con gli occhi dell'IA\" sono venute fuori cose così: dispositivi con nomi che in casa nessuno usa (e quindi a voce non li trovava, finché non ho aggiunto gli alias), entità esposte che non serviva esporre, e qualche automazione che non reggeva se un sensore diventava \"non disponibile\". Niente che rompesse tutto, ma sono proprio le piccole cose che a voce fanno la differenza."
+  },
+  {
+   "id": "G012",
+   "tipo": "risposta a un commento (post \"due assistenti\" di oggi)",
+   "gruppo": "Home Assistant Italia",
+   "a_chi": "Cristiano Federico: \"interessante, puoi approfondire?\"",
+   "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
+   "testo": "Certo! In breve: in Impostazioni > Assistenti vocali crei due assistenti con la stessa IA. Al primo, quello dei satelliti, nelle opzioni dell'agente IA lasci solo \"Controllo dispositivi\". Il secondo lo usi solo tu, dal browser o dall'app, e lì dai anche gli strumenti avanzati. Poi in \"Esponi\" scegli le entità una per una, partendo da poche. C'è una parte che ti interessa di più? Voce, sicurezza o costi?"
   }
  ]
 }
