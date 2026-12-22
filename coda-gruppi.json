@@ -160,6 +160,14 @@
    "a_chi": "Ylenia Pini: \"Anya Seton, Katherine (Katherine Swynford) ed Elisabeth Chadwick, Il leone scarlatto (William Marshal)... all'epoca non avevo idea della loro esistenza\"",
    "link": "https://www.facebook.com/groups/2047650275363430/posts/29283675844667505/",
    "testo": "Grazie Ylenia, due scelte bellissime! Katherine è uno di quei romanzi che fanno venire voglia di aprire un libro di storia appena finito. E William Marshal ha avuto una vita così avventurosa che sembra inventata. Vediamo chi altro ne aggiunge, la lista sta venendo bene."
+  },
+  {
+   "id": "G020",
+   "tipo": "risposta a un commento (post \"due assistenti\")",
+   "gruppo": "Home Assistant Italia",
+   "a_chi": "Andrea Carraro (seconda domanda): \"se cambi il colore alla casa o modifichi qualcosa, saresti in grado di aggiornarlo? ... mi son fatto tutto il 3d dell'abitazione... se domani cambiassi qualcosa non sarei in grado di aggiornarlo\"",
+   "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
+   "testo": "Ah, ora ho capito, ed è un dubbio giusto. Il mio consiglio è questo: tutto quello che ti prepara l'IA tienilo in file che sai leggere (lo YAML della dashboard, le automazioni) e chiedile sempre di spiegarti con un commento cosa fa ogni pezzo. Così, anche senza IA, sai dove mettere le mani. Per una cosa come il 3D della casa è più difficile: lì conviene salvarsi anche i file del modello e due righe di appunti su come l'hai fatto. E prima di ogni modifica, un backup."
   }
  ]
 }
