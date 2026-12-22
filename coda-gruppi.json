@@ -136,6 +136,30 @@
    "a_chi": "Andrea Carraro: \"Ma quando qualcosa cambierà... e l'AI cambia piano, non fosse più gratuita o altro... Sarai in grado di intervenire e sistemare?\"",
    "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
    "testo": "Domanda giustissima, ed è il motivo per cui l'ho impostata così. I comandi di tutti i giorni (luci, prese, scene) li gestisce Home Assistant in locale, senza IA: se domani l'IA smette di rispondere, perché finisce il credito o cambia il piano, \"accendi la luce\" continua a funzionare. L'IA è un di più per le richieste più libere, non la base della casa. E se un giorno il servizio non mi conviene più, cambio l'agente (un altro servizio o un modello in locale come Ollama) senza rifare le automazioni."
+  },
+  {
+   "id": "G017",
+   "tipo": "post per DOMANI 23/12 alle 13:30, lancio libro HA e IA post 2 (immagine: 2026-12-23-costi-ia.jpg, te la apro io in una scheda)",
+   "gruppo": "HA Italia Principianti (consigli + PS con il titolo)",
+   "a_chi": "",
+   "link": "https://www.facebook.com/groups/4105659179665542/",
+   "testo": "Quanto costa davvero un'IA che parla con la casa? I miei conti di un anno\n\nMe lo chiedono spesso, quindi metto i numeri veri di casa mia: voce, telecamere che riconoscono le persone, promemoria della raccolta differenziata e un messaggio la sera che riassume la giornata.\n\n- Voce e chat: circa 4,20 euro l'anno\n- Promemoria raccolta (l'IA legge il PDF del calendario): 5,40 euro\n- Telecamere: 21,60 euro\n- Lavoro di configurazione con l'IA: 7,20 euro\n- Messaggio della sera: 0,60 euro\n- Corrente del mini PC per l'IA locale: 3 euro\n\nTotale circa 42 euro l'anno, 3,50 al mese.\n\nTre trucchi che fanno la differenza:\n1) Un filtro locale davanti alle telecamere. Un rilevatore gratuito in casa scarta le immagini senza persone: mi ha tolto il 90% delle chiamate inutili.\n2) Il modello più economico per la voce. Per \"accendi la luce\" non serve il modello più potente, e i comandi semplici li gestisce Home Assistant da solo.\n3) Un limite di spesa sull'account. Ti protegge da un'automazione che per errore chiama l'IA in loop.\n\nPS: ho messo tutto, conti compresi, nel terzo volume della mia serie su Home Assistant, appena uscito: \"Home Assistant e Intelligenza Artificiale\". Se interessa, il link lo do a chi lo chiede nei commenti."
+  },
+  {
+   "id": "G018",
+   "tipo": "risposta a un commento (post \"due assistenti\")",
+   "gruppo": "Home Assistant Italia",
+   "a_chi": "Ale Fa: \"Credo sia l'equivalente di far fare una azione usando due modelli e confrontando i risultati. Solo se sono uguali si fa l'azione. Ancora meglio sarebbe con 3\"",
+   "link": "https://www.facebook.com/groups/147299622598134/posts/2051706678824076/",
+   "testo": "Interessante anche quello, ma qui l'idea è diversa: non sono due IA che si controllano a vicenda, sono due \"porte\" con permessi diversi. Quella dei satelliti può solo accendere e spegnere quello che hai esposto; quella da amministratore può toccare la configurazione, e la uso solo io. Il confronto tra più modelli che dici tu ha senso per le decisioni delicate, però raddoppia (o triplica) costi e tempi di risposta: per \"accendi la luce\" è troppo."
+  },
+  {
+   "id": "G019",
+   "tipo": "risposta a un commento (post \"personaggio dimenticato\")",
+   "gruppo": "Romanzi storici",
+   "a_chi": "Ylenia Pini: \"Anya Seton, Katherine (Katherine Swynford) ed Elisabeth Chadwick, Il leone scarlatto (William Marshal)... all'epoca non avevo idea della loro esistenza\"",
+   "link": "https://www.facebook.com/groups/2047650275363430/posts/29283675844667505/",
+   "testo": "Grazie Ylenia, due scelte bellissime! Katherine è uno di quei romanzi che fanno venire voglia di aprire un libro di storia appena finito. E William Marshal ha avuto una vita così avventurosa che sembra inventata. Vediamo chi altro ne aggiunge, la lista sta venendo bene."
   }
  ]
 }
