@@ -28,6 +28,14 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-25dic-luci-blu-natale.jpg | tazza su coperta davanti alla finestra innevata, con il libro | Pexels 29784887, https://www.pexels.com/photo/cozy-coffee-cup-on-blanket-by-winter-window-29784887/ |
 | post-25dic-asiago-miele.jpg | tagliere di formaggi con miele | Pexels 4087618, https://www.pexels.com/photo/assorted-cheese-on-wooden-board-4087618/ |
 | post-22dic-ia-errore.jpg | dispositivi smart home (telecamera, hub, lampadina) | Pexels 30169978, https://www.pexels.com/photo/smart-home-devices-camera-speaker-lightbulb-30169978/ |
+| post-26dic-contatore.jpg | cucina con bollitore sui fornelli, con il libro | Pexels 21287221, https://www.pexels.com/photo/kitchen-in-house-21287221/ |
+| post-26dic-vino-nero.jpg | cantina con botti | Pexels 36826093, https://www.pexels.com/photo/dimly-lit-wine-cellar-with-oak-barrels-36826093/ |
+| post-27dic-foto-al-sicuro.jpg | scatola di vecchie fotografie | Pexels 34384410, https://www.pexels.com/photo/box-of-vintage-photographs-on-wooden-table-34384410/ |
+| post-27dic-suggerimento.jpg | tavolo con calici e menu | Pexels 16548526, https://www.pexels.com/photo/menu-cards-and-two-empty-wineglasses-on-a-wooden-table-16548526/ |
+| post-28dic-dico-cosa-voglio.jpg | soggiorno con lampada accesa | Pexels 16764178, https://www.pexels.com/photo/a-cosy-living-room-16764178/ |
+| post-28dic-oro-verde.jpg | tavolo con bottiglie di olio (etichette sfocate), con il libro | Pexels 7436113, https://www.pexels.com/photo/wooden-table-with-bottles-of-olive-oil-and-cutlery-7436113/ |
+| post-29dic-spese-invisibili.jpg | portafoglio con euro | Pexels 29697760, https://www.pexels.com/photo/brown-wallet-with-currency-and-coins-on-table-29697760/ |
+| post-29dic-lenticchie.jpg | barattoli con lenticchie | Pexels 8287244, https://www.pexels.com/photo/clear-glass-jars-with-raw-beans-seeds-and-rice-on-brown-wooden-table-8287244/ |
 
 Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
@@ -37,3 +45,4 @@ L21 Il miracolo delle officine: copertina vera inviata da Dario il 14 dic.
 L46 Far parlare i sistemi: copertina vera, ritagliata dal PDF KDP sul Drive di Dario (16 dic).
 L22 Il segreto della stella: copertina ricostruita da Claude (14 dic, su richiesta di Dario) con le illustrazioni di copertina di Dario dal Drive, titolo e nome autore; possono differire dalla copertina su Amazon.
 L23 Luci blu sulla neve: copertina ricostruita da Claude (20 dic) con l'illustrazione di copertina di Dario dal Drive (solo la parte con l'ambulanza), titolo e nome autore; può differire dalla copertina su Amazon.
+L12 Oro verde: copertina ricostruita da Claude (23 dic) con l'illustrazione di copertina di Dario dal Drive (solo la parte con l'ulivo), titolo, sottotitolo abbreviato e nome autore; può differire dalla copertina su Amazon.

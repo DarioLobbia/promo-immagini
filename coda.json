@@ -234,6 +234,78 @@
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-25dic-asiago-miele.jpg",
       "didascalia": "Il tagliere di Natale ha bisogno di un vasetto di miele. Ma quale? 🧀🍯\n\nDal libro, gli abbinamenti per l'Asiago:\n• Asiago Fresco: mieli tenui come acacia o millefiori chiaro, oppure una confettura di agrumi.\n• Mezzano: mieli più aromatici, tiglio o castagno, o una confettura di fichi o pere.\n• Vecchio e Stravecchio: la mostarda di frutta, o un miele di castagno dal retrogusto amaro.\n\nE il pane? Semplice e leggero con il Fresco, segale, cereali o noci con lo Stagionato.\n\nIl mondo dell'Asiago: storia, sapori e segreti dell'Altopiano dei Sette Comuni.\n\nSu Amazon: amazon.it/dp/B0FJS8HSRS\n\n#asiago #formaggio #tagliere #abbinamenti #altopianodiasiago #cucinaveneta #natale"
+    },
+    {
+      "id": "P033",
+      "data": "2026-12-26",
+      "ora": "09:00",
+      "libro": "Home Assistant in pratica",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-26dic-contatore.jpg",
+      "didascalia": "Pranzo di Santo Stefano. Il forno cuoce le lasagne, la lavatrice scalda l'acqua, qualcuno accende il bollitore. Clac. Buio. 🔌\n\n\"Il contatore non avvisa: stacca. Vogliamo che ci avvisi la casa, un attimo prima.\"\n\nÈ la scheda 9 di Home Assistant in pratica. Serve un sensore che legga la potenza totale della casa, poi l'automazione è breve:\n• Quando: la potenza supera 3000 W\n• Per: 20 secondi, così i picchi brevissimi non contano\n• Allora: notifica sul telefono, \"Spegni qualcosa prima che stacchi!\"\n\nHai un contratto da 4,5 o 6 kW? Adatta la soglia: circa il 90-100% della potenza impegnata è un buon punto di partenza.\n\nHome Assistant in pratica: la Top 50 delle automazioni per la casa italiana.\n\nSu Amazon: amazon.it/dp/B0HTHG16SC\n\n#homeassistant #domotica #contatore #casaintelligente #smarthome #automazioni #santostefano"
+    },
+    {
+      "id": "P034",
+      "data": "2026-12-26",
+      "ora": "18:30",
+      "libro": "La maledizione del vino nero",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-26dic-vino-nero.jpg",
+      "didascalia": "Bolgheri, una mattina di settembre. La ruspa che scava la nuova cantina si ferma di colpo. 🍷\n\n«C'è qualcosa di duro, là sotto. Non sembra roccia ed è troppo regolare.»\n\nMarco Aldobrandini ha lasciato Milano per un sogno fatto di pietre e vigne. Sotto la sua collina, invece del terreno, trova una pietra incisa: un sigillo tombale etrusco del IV secolo avanti Cristo. E il sigillo parla di sei anfore e di un vino che non è vino normale.\n\nUn romanzo da leggere la sera, con le luci basse.\n\nLa maledizione del vino nero.\n\nSu Amazon: amazon.it/dp/B0FR9LT6XL\n\n#romanzo #etruschi #bolgheri #mistero #toscana #libri #leggere"
+    },
+    {
+      "id": "P035",
+      "data": "2026-12-27",
+      "ora": "09:00",
+      "libro": "Self hosting per tutti",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-27dic-foto-al-sicuro.jpg",
+      "didascalia": "Quante foto hai scattato tra la Vigilia e Santo Stefano? E dove sono finite? 📷\n\n\"Le foto sono l'unico dato veramente insostituibile che hai. Perdi documenti, li riottieni. Perdi password, le resetti. Perdi le foto, sono sparite per sempre.\"\n\nNel libro c'è un capitolo intero su Immich: caricamento automatico dal telefono, ricerca, album condivisi con i nonni, tutto su un disco in casa tua. Con un avviso importante: Immich non è un backup. Per dormire tranquilli servono:\n• una copia automatica ogni notte su un disco esterno\n• una copia fuori casa, per esempio un secondo disco dai genitori o da un amico\n\nSelf hosting per tutti: i tuoi dati, a casa tua, sotto il tuo controllo.\n\nSu Amazon: amazon.it/dp/B0GJQJY7VP\n\n#selfhosting #immich #backup #foto #privacy #homeserver #tecnologia"
+    },
+    {
+      "id": "P036",
+      "data": "2026-12-27",
+      "ora": "18:30",
+      "libro": "Il valore di un suggerimento",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-27dic-suggerimento.jpg",
+      "didascalia": "San Silvestro si avvicina e in sala si prepara una delle serate più intense dell'anno. 🥂\n\nLa differenza, al tavolo, spesso la fa una frase. Invece di \"Vuole patatine?\", il manuale propone di raccontare il piatto: tagliate a mano, dorate, perfette con quello che il cliente ha già scelto.\n\nTre idee dal libro:\n• Conosci il menu: un consiglio è credibile solo se sai di cosa parli.\n• Scegli il momento: meglio mentre il cliente sta ancora decidendo.\n• Sappi fare marcia indietro: se vedi impazienza o fastidio, fermati.\n\nNon è spingere, è consigliare.\n\nIl valore di un suggerimento: manuale di up-selling e cross-selling per il personale di sala.\n\nSu Amazon: amazon.it/dp/B0G2LRQN9S\n\n#ristorazione #cameriere #sala #ospitalità #ristorante #formazione #capodanno"
+    },
+    {
+      "id": "P037",
+      "data": "2026-12-28",
+      "ora": "09:00",
+      "libro": "Home Assistant senza limiti",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-28dic-dico-cosa-voglio.jpg",
+      "didascalia": "Marco ha sessantasette anni e le app sul telefono non le sopportava. 🏠\n\nRientrava con le borse della spesa, cercava l'app giusta, e intanto le luci restavano spente. \"Ma non posso semplicemente dirgli di accendersi?\"\n\nTre settimane dopo comandava la casa con la voce. E qualche mese più tardi: «Non penso più a dove sono gli interruttori, a quale app aprire, a niente. Dico cosa voglio, e succede. È diventato normale.»\n\nUn consiglio dal capitolo: dai nomi precisi ai dispositivi. Non \"Luce\", ma \"Luce soggiorno\". Se due luci hanno lo stesso nome, l'assistente non sa quale accendere.\n\nE tu, alla casa parli già o usi ancora gli interruttori?\n\nHome Assistant senza limiti.\n\nSu Amazon: amazon.it/dp/B0GP9Y3ZRX\n\n#homeassistant #assistentevocale #domotica #smarthome #casaintelligente #googlehome #alexa"
+    },
+    {
+      "id": "P038",
+      "data": "2026-12-28",
+      "ora": "18:30",
+      "libro": "Oro verde",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-28dic-oro-verde.jpg",
+      "didascalia": "Maremma, fine febbraio, vento gelido tra i rami. Un padre insegna alla figlia a potare. 🌿\n\n«L'olivo è come noi: ha bisogno di respirare e di vedere la luce.»\n\nVel è etrusco e agli ulivi parla come a vecchi amici. Oltre il fosso c'è Decimo, romano, che la terra la misura e la mette in filari. Tra i due campi, Tana e Lucio si guardano per la prima volta.\n\nOro verde racconta l'incontro tra due popoli attraverso un anno di lavoro nell'uliveto: la potatura, la fioritura, la raccolta, l'olio nuovo.\n\nOro verde: terra, radici e amore al tempo degli dèi caduti.\n\nSu Amazon: amazon.it/dp/B0FPQM2K1R\n\n#romanzostorico #etruschi #maremma #olio #uliveto #toscana #libri"
+    },
+    {
+      "id": "P039",
+      "data": "2026-12-29",
+      "ora": "09:00",
+      "libro": "Finanza personale per principianti",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-29dic-spese-invisibili.jpg",
+      "didascalia": "Prima dei buoni propositi, un'occhiata all'estratto conto. 💶\n\nNel libro si chiamano spese invisibili: sono piccole, automatiche, e nessuno le controlla. Qualche conto:\n• 10 € al mese di abbonamento TV non usato = 120 € l'anno\n• 4,50 € al mese di costi bancari = 54 € l'anno\n• 30 € al mese di consegne a domicilio, per pigrizia = 360 € l'anno\n\nCome si fa:\n1. Esporta gli ultimi 2-3 estratti conto.\n2. Scrivi la \"lista delle ombre\": le spese ricorrenti che ti sorprendono.\n3. Per ognuna decidi: tenere, tagliare o sostituire.\n4. Ripeti il controllo una domenica al mese.\n\nE il caffè al bar? Se è un piacere consapevole, va benissimo.\n\nFinanza personale per principianti.\n\nSu Amazon: amazon.it/dp/B0FJ4YSMDT\n\n#finanzapersonale #risparmio #budget #buonipropositi #soldi #abbonamenti #libri"
+    },
+    {
+      "id": "P040",
+      "data": "2026-12-29",
+      "ora": "18:30",
+      "libro": "L'eredità della Bassa",
+      "approvato": false,
+      "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-29dic-lenticchie.jpg",
+      "didascalia": "Le lenticchie sono pronte. Manca il cotechino. 🍽️\n\nA Reggiolo, Daniele ne regala uno a Marco, fatto con il metodo tradizionale:\n\n«Questo è per te. Cucinalo a Capodanno, con le lenticchie. E quando lo mangi, ricorda: la tradizione non è quello che era. È quello che diventa.»\n\nL'eredità della Bassa è un viaggio tra nebbia e saperi, sulle tracce del diario di un nonno: il Parmigiano, i tortelli di Suzzara, l'aceto nei sottotetti di Novellara, il culatello nelle cantine vicino al Po.\n\nA casa tua, cotechino o zampone?\n\nL'eredità della Bassa.\n\nSu Amazon: amazon.it/dp/B0GBGC8MRL\n\n#cotechino #lenticchie #capodanno #bassapadana #tradizioni #cucinaemiliana #libri"
     }
   ]
 }
