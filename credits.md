@@ -36,6 +36,7 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-28dic-oro-verde.jpg | tavolo con bottiglie di olio (etichette sfocate), con il libro | Pexels 7436113, https://www.pexels.com/photo/wooden-table-with-bottles-of-olive-oil-and-cutlery-7436113/ |
 | post-29dic-spese-invisibili.jpg | portafoglio con euro | Pexels 29697760, https://www.pexels.com/photo/brown-wallet-with-currency-and-coins-on-table-29697760/ |
 | post-29dic-lenticchie.jpg | barattoli con lenticchie | Pexels 8287244, https://www.pexels.com/photo/clear-glass-jars-with-raw-beans-seeds-and-rice-on-brown-wooden-table-8287244/ |
+| post-26dic-ebook-gratis.jpg | poltrona accanto all'albero di Natale (scritta sul cuscino rimossa) | Pexels 6295229, https://www.pexels.com/photo/armchair-beside-the-christmas-tree-6295229/ |
 
 Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
