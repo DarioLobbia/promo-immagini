@@ -37,6 +37,14 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-29dic-spese-invisibili.jpg | portafoglio con euro | Pexels 29697760, https://www.pexels.com/photo/brown-wallet-with-currency-and-coins-on-table-29697760/ |
 | post-29dic-lenticchie.jpg | barattoli con lenticchie | Pexels 8287244, https://www.pexels.com/photo/clear-glass-jars-with-raw-beans-seeds-and-rice-on-brown-wooden-table-8287244/ |
 | post-26dic-ebook-gratis.jpg | poltrona accanto all'albero di Natale (scritta sul cuscino rimossa) | Pexels 6295229, https://www.pexels.com/photo/armchair-beside-the-christmas-tree-6295229/ |
+| post-30dic-chiavi.jpg | vecchie chiavi su legno | Pexels 5097277, https://www.pexels.com/photo/black-metal-tool-on-brown-wooden-table-5097277/ |
+| post-30dic-tavola-savoia.jpg | tavola d'epoca con candelabro e porcellane | Pexels 15864308, https://www.pexels.com/photo/elegant-table-setting-with-candle-holder-15864308/ |
+| post-31dic-termosifone.jpg | termosifone vicino alla finestra | Pexels 4819052, https://www.pexels.com/photo/old-radiator-near-windowsill-at-home-in-daylight-4819052/ |
+| post-31dic-gelsomino.jpg | gelsomino su fondo scuro | Pexels 36047785, https://www.pexels.com/photo/white-jasmine-flowers-against-dark-background-36047785/ |
+| post-01gen-casa-comoda.jpg | soggiorno con tazza di caffè, con il libro | Pexels 40919657, https://www.pexels.com/photo/cozy-living-room-with-coffee-in-morning-light-40919657/ |
+| post-01gen-pane-ribollita.jpg | pane a fette su tagliere | Pexels 33534834, https://www.pexels.com/photo/rustic-sourdough-bread-on-wooden-board-33534834/ |
+| post-02gen-cestino-frutta.jpg | cestino di frutta | Pexels 10323025, https://www.pexels.com/photo/fruits-on-brown-woven-basket-10323025/ |
+| post-02gen-luce-prima.jpg | candela e libri antichi | Pexels 16827795, https://www.pexels.com/photo/old-books-on-the-table-reading-by-candlelight-magnifier-16827795/ |
 
 Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
