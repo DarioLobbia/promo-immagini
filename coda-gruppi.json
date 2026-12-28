@@ -336,6 +336,38 @@
    "a_chi": "Dino Salustri (tre modelli in locale per l'analisi video, con supervisore e orchestratore)",
    "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
    "testo": "Bellissimo Dino, tre modelli in locale con un supervisore è un bel passo oltre il mio. Io per ora in casa ho solo il filtro che riconosce le persone, e la descrizione la lascio a Claude. Che hardware usi per far girare in locale i modelli video?"
+  },
+  {
+   "id": "G046",
+   "tipo": "risposta a un commento (nuovo stile). DATO: il post 'sei cose' è a 18 reazioni e 21 commenti; Max è positivo e cita la sola lettura",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Max Tuveri (contesto e regole chiare, backup e controllo umano, si segna 'comincia in sola lettura')",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Sulla sola lettura sono d'accordo, Max. È il modo più tranquillo di partire: se sbaglia, al massimo ti dà un'informazione sbagliata, non ti spegne il riscaldamento 😉"
+  },
+  {
+   "id": "G047",
+   "tipo": "risposta a un commento (nuovo stile). DATO: chi non ha domotica è il lettore ideale dei libri HA, ma qui niente titoli (il gruppo vieta la pubblicità)",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Andrea Concato ('non ho nulla di domotico, solo le app per la climatizzazione')",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Allora sei già più avanti di quanto pensi, Andrea. Tanti climatizzatori che hanno l'app si possono collegare a Home Assistant, e da lì si aggiunge un pezzo alla volta. Io ho iniziato a gennaio 2025 con un mini pc usato da 64 euro... per partire secondo me basta quello."
+  },
+  {
+   "id": "G048",
+   "tipo": "post di comunità (storia), mar 29/12 ore 10:30, solo testo. DATO: il cappello alla Lobbia in Rivista Storica ha fatto 6 reazioni ma 0 commenti; qui provo un gruppo nuovo e chiudo con una domanda vera sugli archivi",
+   "gruppo": "Amici del Risorgimento (groups/amicidelrisorgimento), primo post nel gruppo",
+   "a_chi": "nuovo post nel gruppo",
+   "link": "https://www.facebook.com/groups/amicidelrisorgimento/",
+   "testo": "Nell'elenco dei Mille c'è anche un ingegnere di Asiago, Cristiano Lobbia. Porto il suo cognome, e forse per questo la sua storia mi è sempre rimasta addosso.\n\nEra nato sull'Altopiano nel 1826. Nel 1860 parte con Garibaldi, poi passa alla politica: nel 1867 è deputato per il collegio di Thiene. Due anni dopo denuncia lo scandalo della Regìa dei tabacchi, e il 15 giugno 1869 a Firenze, in via dell'Amorino, lo aggrediscono. Invece di credergli, lo accusano di essersi inventato tutto.\n\nOggi di lui resta quasi solo un cappello, quello ammaccato quella notte, che poi diventò di moda come \"cappello alla Lobbia\". A me è sempre sembrato poco, per uno che era sbarcato a Marsala.\n\nQualcuno qui ha mai trovato lettere o documenti suoi? Mi piacerebbe sapere cosa c'è negli archivi..."
+  },
+  {
+   "id": "G049",
+   "tipo": "post di comunità (ricetta completa), mar 29/12 ore 18:30, solo testo. DATO: la ricetta completa è il formato migliore nei gruppi toscani (ribollita 25/30); gruppo nuovo, primo post. Fonte: il libro di cucina toscana di Dario",
+   "gruppo": "La vera cucina Toscana. (972216058230744), primo post nel gruppo",
+   "a_chi": "nuovo post nel gruppo",
+   "link": "https://www.facebook.com/groups/972216058230744/",
+   "testo": "Fagioli al fiasco\n\nIl nome viene dal fiasco del vino. Una volta lo riempivano di fagioli e acqua, lo tappavano e lo lasciavano tra la brace del camino per ore. Cottura lentissima, niente bollore, e i fagioli venivano cremosi senza spaccarsi.\n\nOggi il fiasco sul fuoco è meglio lasciarlo stare, il vetro può rompersi. Una pentola dal fondo spesso, di coccio o di ghisa, fa lo stesso lavoro.\n\nPer 4 persone\n500 g di cannellini secchi\n2 o 3 spicchi d'aglio\n3 o 4 foglie di salvia\nolio extravergine toscano, abbondante\nsale e pepe nero\n\nAmmollo in acqua fredda per almeno 12 ore. Poi si scolano, si mettono nella pentola con l'aglio e la salvia e si coprono d'acqua fredda, due dita sopra i fagioli. Il sale non va messo adesso, altrimenti restano duri.\n\nSi porta a bollore, poi fiamma al minimo e coperchio, per un'ora e mezza o due, finché sono tenerissimi. Il brodo deve restare torbido.\n\nAlla fine sale e pepe, e si servono caldi nel loro brodetto con un bel giro d'olio a crudo. Il pomodoro qui non c'entra: con il pomodoro diventano fagioli all'uccelletto.\n\nCon i cannellini in scatola si fa prima: sciacquati bene, 10-15 minuti con aglio, salvia e un po' d'acqua."
   }
  ]
 }
