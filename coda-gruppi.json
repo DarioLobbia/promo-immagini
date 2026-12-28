@@ -312,6 +312,30 @@
    "a_chi": "Gennaro Dodaro (\"Puoi darci più dettagli?\")",
    "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
    "testo": "Ciao Gennaro, li ho messi rispondendo a Silvia qui sotto. Se ti interessa una parte in particolare (voce, telecamere o il messaggio della sera) dimmi pure."
+  },
+  {
+   "id": "G043",
+   "tipo": "risposta a una CRITICA, appena approvata. DATO: due commenti dicono che il post è vago (niente come, niente dettagli); le risposte con i dettagli sono già online",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Andrea Balza (\"post inutile, scritto da una IA: non dici che domotica hai, come hai collegato Claude, cosa intendi con locale e con filtri\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Hai ragione Andrea, nel post ho messo le lezioni e non il come, e così resta vago. Il come l'ho scritto qui sopra rispondendo a Silvia: Home Assistant su un mini PC, e Claude collegato in due modi, dalla chat con il connettore MCP oppure con le API per la voce, le telecamere e il messaggio della sera.\n\nPer \"locale\" intendo i comandi che Home Assistant capisce da solo, senza mandarli a Claude. Per \"filtro\" un rilevatore gratuito che gira in casa (Doods2) e controlla se nell'immagine c'è una persona: solo allora l'immagine va a Claude. Grazie della critica, mi serve per scrivere meglio la prossima volta."
+  },
+  {
+   "id": "G044",
+   "tipo": "risposta a una CRITICA, appena approvata. DATO: stessa critica di Andrea Balza",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Andrea Andena (\"non si capisce nulla: che domotica usi, cosa intendi con locale, cosa fa Claude in pratica, usi un'app creata da te?\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Giusto Andrea, ho risposto nel dettaglio qui sopra a Silvia e ad Andrea Balza. In breve: la domotica è Home Assistant; \"locale\" sono i comandi che Home Assistant gestisce da solo, senza IA; Claude capisce le frasi dette a voce, descrive le immagini delle telecamere quando c'è una persona e scrive il riassunto della sera. Nessuna app scritta da me: solo Home Assistant, n8n e le loro integrazioni."
+  },
+  {
+   "id": "G045",
+   "tipo": "risposta a un commento, appena approvata. DATO: Dino porta un'esperienza più avanzata, utile per far crescere la discussione",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Dino Salustri (tre modelli in locale per l'analisi video, con supervisore e orchestratore)",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Bellissimo Dino, tre modelli in locale con un supervisore è un bel passo oltre il mio. Io per ora in casa ho solo il filtro che riconosce le persone, e la descrizione la lascio a Claude. Che hardware usi per far girare in locale i modelli video?"
   }
  ]
 }
