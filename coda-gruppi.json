@@ -272,6 +272,46 @@
    "a_chi": "Francesco Zambotti, risposta al tuo commento",
    "link": "https://www.facebook.com/groups/147299622598134/permalink/2057543981573679/",
    "testo": "Allora sei già a buon punto. Se anche quelle fuori saranno UniFi Protect, il riconoscimento delle persone lo fanno le telecamere e in Home Assistant arriva già pronto come sensore: lo puoi usare come condizione per l'allarme di notte, senza caricare il Green. Quando arrivi a sirene e sensori, se ti serve una mano con Alarmo scrivi pure qui."
+  },
+  {
+   "id": "G033",
+   "tipo": "risposta a un commento, appena approvata. DATO: il post ha 9 reazioni e 6 commenti in un'ora, quasi tutti chiedono dettagli; Dario 28/12: risposte umane e disponibili, chiarire che i costi sono le chiamate API",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Silvia Neri (\"spiegaci i dettagli di come hai fatto\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Volentieri Silvia! In breve: in casa ho Home Assistant su un mini PC, che è il \"cervello\" della domotica. Le cose fisse (luci a orario, sensori, prese) le fa lui da solo, con normali automazioni, e non costano niente.\n\nL'IA entra solo dove serve capire qualcosa:\n1. La voce: Home Assistant prova prima a capire il comando da solo; se la frase è più complicata la passa a Claude.\n2. Le telecamere: un programma gratuito in casa guarda se nell'immagine c'è una persona, e solo in quel caso la manda a Claude per farsela descrivere.\n3. Il messaggio della sera: un'automazione raccoglie gli eventi della giornata e chiede a Claude di riassumerli in due righe sul telefono.\n\nPer collegare Claude a Home Assistant non basta l'abbonamento della chat: serve una chiave API dalla console di Anthropic, con un credito prepagato, e si paga a consumo. I 3,50 euro al mese sono proprio quelle chiamate. Se vi interessa una parte in particolare chiedete pure."
+  },
+  {
+   "id": "G034",
+   "tipo": "risposta a un commento, appena approvata. DATO: il post ha 9 reazioni e 6 commenti in un'ora, quasi tutti chiedono dettagli; Dario 28/12: risposte umane e disponibili, chiarire che i costi sono le chiamate API",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Stefano Mologni (\"cosa fa che un buon automatismo non possa fare?\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Domanda giusta Stefano: per accendere le luci un buon automatismo basta e avanza, e infatti la gran parte la fanno le automazioni normali. L'IA mi serve quando parlo in modo naturale, tipo \"spegni tutto di sotto tranne la lampada del divano\", o quando c'è da capire qualcosa che cambia: chi c'è davanti alla telecamera, cosa dice il PDF del calendario dei rifiuti. Lì un automatismo classico non arriva."
+  },
+  {
+   "id": "G035",
+   "tipo": "risposta a un commento, appena approvata. DATO: il post ha 9 reazioni e 6 commenti in un'ora, quasi tutti chiedono dettagli; Dario 28/12: risposte umane e disponibili, chiarire che i costi sono le chiamate API",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Ivan Ravinale (\"non ti conveniva fare app leggendo i codici dei sistemi? Non pagavi nulla\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "In parte è proprio così Ivan: tutto quello che si può fare leggendo direttamente i dispositivi lo fa Home Assistant, gratis. Pago solo le chiamate API a Claude per le cose che un programma fisso non sa fare bene, come capire una frase detta a voce o descrivere un'immagine. Per questo la spesa resta sui 3,50 euro al mese."
+  },
+  {
+   "id": "G036",
+   "tipo": "risposta a un commento, appena approvata. DATO: il post ha 9 reazioni e 6 commenti in un'ora, quasi tutti chiedono dettagli; Dario 28/12: risposte umane e disponibili, chiarire che i costi sono le chiamate API",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Giuliana York (\"Spiega\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Certo Giuliana, ho scritto i dettagli qui sotto rispondendo a Silvia. Se qualcosa non è chiaro chiedi pure."
+  },
+  {
+   "id": "G037",
+   "tipo": "risposta a un commento, appena approvata. DATO: il post ha 9 reazioni e 6 commenti in un'ora, quasi tutti chiedono dettagli; Dario 28/12: risposte umane e disponibili, chiarire che i costi sono le chiamate API",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Gennaro Dodaro (\"Puoi darci più dettagli?\")",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Ciao Gennaro, li ho messi rispondendo a Silvia qui sotto. Se ti interessa una parte in particolare (voce, telecamere o il messaggio della sera) dimmi pure."
   }
  ]
 }
