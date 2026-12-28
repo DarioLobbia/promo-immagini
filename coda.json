@@ -323,7 +323,7 @@
       "libro": "Sicurezza informatica: primi passi",
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-30dic-chiavi.jpg",
-      "didascalia": "Se la tua password è \"mario\" o \"qwerty\" un programma la trova in pochi istanti: ne prova milioni al secondo. E se la usi dappertutto, basta che la rubino a un sito qualsiasi per entrare anche negli altri.\n\nIl rimedio che consiglio nel libro è il gestore di password. Ne impari a memoria una sola, lunga, e le altre le inventa e le ricorda lui. Anche 16 caratteri a caso, tanto non li devi scrivere tu.\n\nPoi accendi la verifica in due passaggi, partendo dalla mail. I codici di recupero stampali e mettili in un cassetto: se perdi il telefono rientri solo con quelli.\n\nNe parlo in Sicurezza informatica: primi passi. È un libro piccolo, per chi parte da zero.\n\nSu Amazon: amazon.it/dp/B0FQ4WQ3D7\n\n#sicurezzainformatica #password #privacy #gestoredipassword #libri"
+      "didascalia": "Se la tua password è \"mario\" o \"qwerty\" un programma la trova in pochi istanti: ne prova milioni al secondo. E se la usi dappertutto, basta che la rubino a un sito qualsiasi per entrare anche negli altri.\n\nSecondo me conviene un gestore di password. Ne impari a memoria una sola, lunga, e le altre le inventa e le ricorda lui. Anche 16 caratteri a caso... tanto non li devi scrivere tu.\n\nPoi accendi la verifica in due passaggi, partendo dalla mail. I codici di recupero stampali e mettili in un cassetto: se perdi il telefono rientri solo con quelli.\n\nNe parlo in Sicurezza informatica: primi passi. È un libro piccolo, per chi parte da zero.\n\nSu Amazon: amazon.it/dp/B0FQ4WQ3D7\n\n#sicurezzainformatica #password #privacy #gestoredipassword #libri"
     },
     {
       "id": "P043",
@@ -341,7 +341,7 @@
       "libro": "Home Assistant e il risparmio energetico",
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-31dic-termosifone.jpg",
-      "didascalia": "Finestra aperta per cambiare aria, ci si mette a fare altro e intanto il termosifone va.\n\nCon Home Assistant si sistema così: un sensore sulla finestra, di quelli da 10-15 euro che si attaccano col biadesivo, e una valvola termostatica smart sul termosifone. Quando la finestra si apre la valvola chiude, quando la richiudi riparte. Se passano più di dieci minuti ti arriva un messaggio sul telefono, così ti ricordi di andare a chiudere.\n\nÈ nel capitolo sul riscaldamento di Home Assistant e il risparmio energetico. Se hai già le valvole smart ti manca solo il sensore.\n\nSu Amazon: amazon.it/dp/B0GG4PN6GF\n\n#homeassistant #domotica #riscaldamento #risparmioenergetico #bolletta #termosifoni"
+      "didascalia": "Apri la finestra per cambiare aria, ti metti a fare altro e intanto il termosifone va...\n\nCon Home Assistant si sistema così: un sensore sulla finestra, di quelli da 10-15 euro che si attaccano col biadesivo, e una valvola termostatica smart sul termosifone. Quando la finestra si apre la valvola chiude, quando la richiudi riparte. Se passano più di dieci minuti ti arriva un messaggio sul telefono, così ti ricordi di andare a chiudere.\n\nÈ nel capitolo sul riscaldamento di Home Assistant e il risparmio energetico. Se hai già le valvole smart ti manca solo il sensore.\n\nSu Amazon: amazon.it/dp/B0GG4PN6GF\n\n#homeassistant #domotica #riscaldamento #risparmioenergetico #bolletta #termosifoni"
     },
     {
       "id": "P045",
@@ -359,7 +359,7 @@
       "libro": "Home Assistant per tutti (seconda edizione)",
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-01gen-casa-comoda.jpg",
-      "didascalia": "Buon anno! Se nel 2027 vuoi provare Home Assistant e non sai da dove cominciare, ti dico cosa consiglio nel libro.\n\nPer la prima volta prendi un Home Assistant Green, che è già pronto, oppure un Raspberry Pi 5. Con il Raspberry spendi qualcosa in più per l'alimentatore e la microSD: i problemi strani vengono quasi sempre da lì.\n\nAl primo avvio ti farà vedere i dispositivi che ha trovato in casa e ti verrà voglia di aggiungerli tutti. Aspetta. Fatti prima un giro nei menu e prepara le stanze, dopo si va molto più veloci.\n\nHome Assistant per tutti, seconda edizione, aggiornata alla 2026.11.\n\nSu Amazon: amazon.it/dp/B0HTJ6CK81\n\n#homeassistant #domotica #raspberrypi #homeassistantitalia #smarthome #casaintelligente"
+      "didascalia": "Buon anno! A gennaio 2025, quando ho iniziato con Home Assistant, avevo preso un mini pc Lenovo M92P Tiny. 64 euro in tutto.\n\nSe parti adesso e vuoi meno pensieri c'è Home Assistant Green, che è già pronto, oppure un Raspberry Pi 5. Con il Raspberry spendi qualcosa in più per l'alimentatore e la microSD: i problemi strani vengono quasi sempre da lì.\n\nAl primo avvio ti farà vedere i dispositivi che ha trovato in casa e ti verrà voglia di aggiungerli tutti. Meglio aspettare. Fatti prima un giro nei menu e prepara le stanze, dopo si va molto più veloci.\n\nHome Assistant per tutti, seconda edizione, aggiornata alla 2026.11.\n\nSu Amazon: amazon.it/dp/B0HTJ6CK81\n\n#homeassistant #domotica #raspberrypi #homeassistantitalia #smarthome #casaintelligente"
     },
     {
       "id": "P047",
@@ -368,7 +368,7 @@
       "libro": "La cucina toscana",
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-01gen-pane-ribollita.jpg",
-      "didascalia": "Se dal cenone è avanzato del pane, non buttarlo: domani c'è la ribollita.\n\nServe una zuppa di cavolo nero, verza, patate e cannellini, cotta piano per un'ora e mezza o due. Poi in una zuppiera fai uno strato di zuppa e uno di pane, finendo con la zuppa, e la lasci in frigo tutta la notte. Il giorno dopo la rimetti sul fuoco basso finché è bella calda. Olio buono a crudo e basta.\n\nIl pane dovrebbe essere quello toscano senza sale, vecchio di due o tre giorni.\n\nLe dosi e tutti i passaggi sono in La cucina toscana.\n\nSu Amazon: amazon.it/dp/B0FJYDD1X5\n\n#ribollita #cucinatoscana #paneraffermo #ricettetoscane #cavolonero"
+      "didascalia": "È avanzato del pane dal cenone? Non buttarlo, domani c'è la ribollita...\n\nServe una zuppa di cavolo nero, verza, patate e cannellini, cotta piano per un'ora e mezza o due. Poi in una zuppiera fai uno strato di zuppa e uno di pane, finendo con la zuppa, e la lasci in frigo tutta la notte. Il giorno dopo la rimetti sul fuoco basso finché è bella calda. Olio buono a crudo e sei a posto.\n\nIl pane dovrebbe essere quello toscano senza sale, vecchio di due o tre giorni.\n\nLe dosi e tutti i passaggi sono in La cucina toscana.\n\nSu Amazon: amazon.it/dp/B0FJYDD1X5\n\n#ribollita #cucinatoscana #paneraffermo #ricettetoscane #cavolonero"
     },
     {
       "id": "P048",
@@ -377,7 +377,7 @@
       "libro": "ETF svelati",
       "approvato": false,
       "immagine": "https://raw.githubusercontent.com/DarioLobbia/promo-immagini/main/post-02gen-cestino-frutta.jpg",
-      "didascalia": "Gli ETF li spiego con la frutta. Puoi comprare una mela e un grappolo d'uva, oppure un cestino già fatto con dentro un po' di tutto. L'ETF è il cestino: compri una quota di un fondo che dentro ha tanti titoli.\n\nPrima di comprare, però, conviene sapere a cosa servono quei soldi e quando ti serviranno. Se è fra meno di tre anni, di solito la borsa non è il posto giusto. E chiediti come la prenderesti se una mattina li trovassi scesi del 10%.\n\nIl resto è in ETF svelati, scritto per chi non ha mai investito.\n\nQuesta non è una consulenza finanziaria. Investendo si può anche perdere.\n\nSu Amazon: amazon.it/dp/B0FJLDXXF8\n\n#etf #finanzapersonale #educazionefinanziaria #risparmio #investimenti"
+      "didascalia": "Nel libro gli ETF li ho spiegati con la frutta. Puoi comprare una mela e un grappolo d'uva, oppure un cestino già fatto con dentro un po' di tutto. L'ETF è il cestino: compri una quota di un fondo che dentro ha tanti titoli.\n\nPrima di comprare, però, conviene sapere a cosa servono quei soldi e quando ti serviranno. Se è fra meno di tre anni, di solito la borsa non è il posto giusto. E chiediti come la prenderesti se una mattina li trovassi scesi del 10%.\n\nIl resto è in ETF svelati, scritto per chi non ha mai investito.\n\nQuesta non è una consulenza finanziaria. Investendo si può anche perdere.\n\nSu Amazon: amazon.it/dp/B0FJLDXXF8\n\n#etf #finanzapersonale #educazionefinanziaria #risparmio #investimenti"
     },
     {
       "id": "P049",
