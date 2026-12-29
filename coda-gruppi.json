@@ -392,6 +392,30 @@
    "a_chi": "Jacopo De Cinque (Green, Raspberry o mini PC? protocollo? telecamere? serrande? Connect?)",
    "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
    "testo": "Ciao Jacopo, Home Assistant gira su un mini pc Lenovo M92p Tiny, quello da 64 euro, installato in Docker. Niente Green né Raspberry. Le telecamere sono cinque LSC Smart Connect da interno, che vanno su Tuya, e una Imou fuori. Da fuori casa ci entro con Tailscale, non con il cloud di Home Assistant. Per prese e consumi uso degli Shelly in wifi."
+  },
+  {
+   "id": "G053",
+   "tipo": "risposta a un commento (nuovo stile). DATO: il post 'sei cose' è a 28 reazioni e 38 commenti; la domanda di Dario Gualtieri è la confusione più comune (assistente vocale = domotica)",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Dario Gualtieri ('Ma non era solo Alexa e Google domotizzabili? Cosa mi sono perso?')",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Alexa e Google sono solo il modo di dare i comandi a voce. In mezzo c'è Home Assistant, un programma gratuito che parla con prese, luci e sensori di marche diverse, anche quelli che con Alexa non vanno. L'IA la colleghi lì, e da lì comanda tutta la casa."
+  },
+  {
+   "id": "G054",
+   "tipo": "post di aiuto, mer 30/12 ore 13:30, solo testo, con PS sul libro (ammesso in Principianti). DATO: in Principianti rendono i consigli pratici (5 cose 26/21, costi IA 18/13 con 2 condivisioni). Tema di stagione: case vuote nelle feste. Contenuto dalla scheda 27 del libro Top 50 (una scheda, ben sotto il 10%)",
+   "gruppo": "HA Italia Principianti (4105659179665542), ultimo post il 23/12",
+   "a_chi": "nuovo post nel gruppo",
+   "link": "https://www.facebook.com/groups/4105659179665542/",
+   "testo": "Chi in questi giorni lascia casa per qualche giorno, con le tapparelle giù e tutto spento... da fuori si vede. E il timer meccanico che accende la lampada alle 21 in punto, dopo tre sere l'ha capito anche chi passa in strada.\n\nCon Home Assistant si fa meglio, e con poco. Serve un aiutante Selezione, per esempio \"Modalità casa\" con le opzioni Normale e Vacanza. Poi un'automazione che parte un quarto d'ora dopo il tramonto, solo se la modalità è Vacanza, e accende e spegne le luci di soggiorno, cucina e camera con dei ritardi a caso.\n\nIl trucco è nel campo dei minuti del ritardo: invece di un numero si scrive {{ range(0, 30) | random }}, e ogni sera aspetta un tempo diverso, tra 0 e 29 minuti. La sequenza è la sera di una famiglia qualunque: soggiorno, poi cucina, verso le 23 si spegne la cucina e si accende la camera, poi buio.\n\nUna cosa sola da non dimenticare: al rientro rimettete la modalità su Normale, se no la casa continua a fare teatro anche con voi dentro 😉\n\nPS: l'ho presa da una delle schede del mio libro sulle automazioni. Se a qualcuno serve lo YAML completo lo metto nei commenti."
+  },
+  {
+   "id": "G055",
+   "tipo": "post di comunità (ricetta completa), mer 30/12 ore 18:30, solo testo. DATO: la ricetta completa è il formato migliore in cucina (ribollita 25/30, pappa 6 like in un giorno); gruppo nuovo e grande (80.931 membri), primo post. Fonte: il libro di cucina toscana di Dario",
+   "gruppo": "RICETTE FATTE IN CASA (con ricetta) (598644541448077), primo post nel gruppo",
+   "a_chi": "nuovo post nel gruppo",
+   "link": "https://www.facebook.com/groups/598644541448077/",
+   "testo": "Pici all'aglione\n\nI pici sono gli spaghettoni della Toscana del sud, Siena e Grosseto. Solo farina, acqua e un pizzico di sale, arrotolati a mano uno per uno. Vengono irregolari, ed è giusto così.\n\nPer i pici (4 persone)\n400 g di farina 0 o 00\n200-220 ml di acqua tiepida\nun pizzico di sale\nsemola rimacinata per spolverare\n\nFarina a fontana, sale al centro e l'acqua tiepida un po' alla volta. Si impasta forte per 10-15 minuti, finché il panetto è liscio e sodo. Poi riposo coperto, almeno mezz'ora, meglio un'ora.\n\nSi stende a un centimetro di spessore e si taglia a strisce larghe un centimetro. Ogni striscia si fa rotolare sulla spianatoia con le dita, allungandola, fino a 3-4 mm di diametro. Man mano che sono pronti vanno su un vassoio con la semola, senza sovrapporli.\n\nPer il sugo\n6-8 spicchi di aglione della Valdichiana (oppure 3-4 spicchi d'aglio normale)\n400 g di pelati\nolio extravergine toscano, abbondante\npeperoncino a piacere\nsale, pepe e un po' di prezzemolo\n\nL'aglione si trita e va in padella con l'olio a fuoco molto dolce: deve appassire, non bruciare, altrimenti diventa amaro. Poi i pelati schiacciati, un po' di sale, e 20-30 minuti a fuoco medio-basso finché il sugo si addensa.\n\nI pici cuociono in 4-6 minuti in acqua salata. Si scolano direttamente nella padella del sugo, si mescola, e in tavola con prezzemolo e un filo d'olio a crudo.\n\nL'aglione è più dolce e si digerisce meglio dell'aglio comune. Se usate quello normale, mettetene la metà."
   }
  ]
 }
