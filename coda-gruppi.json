@@ -368,6 +368,30 @@
    "a_chi": "nuovo post nel gruppo",
    "link": "https://www.facebook.com/groups/972216058230744/",
    "testo": "Fagioli al fiasco\n\nIl nome viene dal fiasco del vino. Una volta lo riempivano di fagioli e acqua, lo tappavano e lo lasciavano tra la brace del camino per ore. Cottura lentissima, niente bollore, e i fagioli venivano cremosi senza spaccarsi.\n\nOggi il fiasco sul fuoco è meglio lasciarlo stare, il vetro può rompersi. Una pentola dal fondo spesso, di coccio o di ghisa, fa lo stesso lavoro.\n\nPer 4 persone\n500 g di cannellini secchi\n2 o 3 spicchi d'aglio\n3 o 4 foglie di salvia\nolio extravergine toscano, abbondante\nsale e pepe nero\n\nAmmollo in acqua fredda per almeno 12 ore. Poi si scolano, si mettono nella pentola con l'aglio e la salvia e si coprono d'acqua fredda, due dita sopra i fagioli. Il sale non va messo adesso, altrimenti restano duri.\n\nSi porta a bollore, poi fiamma al minimo e coperchio, per un'ora e mezza o due, finché sono tenerissimi. Il brodo deve restare torbido.\n\nAlla fine sale e pepe, e si servono caldi nel loro brodetto con un bel giro d'olio a crudo. Il pomodoro qui non c'entra: con il pomodoro diventano fagioli all'uccelletto.\n\nCon i cannellini in scatola si fa prima: sciacquati bene, 10-15 minuti con aglio, salvia e un po' d'acqua."
+  },
+  {
+   "id": "G050",
+   "tipo": "risposta a una CORREZIONE (Lobbia). DATO: la pagina 'Le cavolate dei neoborbonici' non trova Lobbia nell'elenco dei Mille di Quarto. Verificato su Wikipedia: nel 1860 partecipa all'impresa ma non risulta tra i partiti da Quarto; si distingue alla presa di Messina",
+   "gruppo": "Amici del Risorgimento, post su Cristiano Lobbia del 29/12",
+   "a_chi": "Le cavolate dei neoborbonici (Centro Studi di Marsala, processo del 1869, Epistolario di Garibaldi, Pettinengo)",
+   "link": "https://www.facebook.com/groups/amicidelrisorgimento/?multi_permalinks=1934720584549444",
+   "testo": "Ha ragione, e grazie della correzione. Tra quelli partiti da Quarto non c'è, e a Marsala non sbarcò: ho scritto \"i Mille\" in senso largo e ho sbagliato. Nel 1860 arrivò in Sicilia dopo, e le fonti lo ricordano soprattutto per la presa di Messina, dove diventò capo di stato maggiore. Il processo del 1869 e l'Epistolario me li segno, grazie."
+  },
+  {
+   "id": "G051",
+   "tipo": "MODIFICA del post su Lobbia (Modifica post), da fare insieme a G050. Corregge le due frasi sbagliate (elenco dei Mille e Marsala) e lo dice in fondo",
+   "gruppo": "Amici del Risorgimento, post su Cristiano Lobbia del 29/12",
+   "a_chi": "modifica del tuo post",
+   "link": "https://www.facebook.com/groups/amicidelrisorgimento/?multi_permalinks=1934720584549444",
+   "testo": "Nel 1860, in Sicilia con Garibaldi, c'era anche un ingegnere di Asiago, Cristiano Lobbia. Porto il suo cognome, e forse per questo la sua storia mi è sempre rimasta addosso.\n\nEra nato sull'Altopiano nel 1826. Nel 1860 è con Garibaldi in Sicilia e si fa notare alla presa di Messina, poi passa alla politica: nel 1867 è deputato per il collegio di Thiene. Due anni dopo denuncia lo scandalo della Regìa dei tabacchi, e il 15 giugno 1869 a Firenze, in via dell'Amorino, lo aggrediscono. Invece di credergli, lo accusano di essersi inventato tutto.\n\nOggi di lui resta quasi solo un cappello, quello ammaccato quella notte, che poi diventò di moda come \"cappello alla Lobbia\". A me è sempre sembrato poco, per uno che aveva fatto la campagna del 1860.\n\nQualcuno qui ha mai trovato lettere o documenti suoi? Mi piacerebbe sapere cosa c'è negli archivi...\n\n(Corretto: non era tra quelli partiti da Quarto. Grazie a chi me l'ha fatto notare nei commenti.)"
+  },
+  {
+   "id": "G052",
+   "tipo": "risposta a un commento. DATO: Jacopo chiede l'hardware preciso; dati veri presi dal libro HA e IA (impianto di prova). Sulle serrande non ho dati: se le comandi, rispondi tu al messaggio aggiungendo cosa usi",
+   "gruppo": "IA Community Italia (1614848349007261), post 'sei cose che ho imparato' del 28/12",
+   "a_chi": "Jacopo De Cinque (Green, Raspberry o mini PC? protocollo? telecamere? serrande? Connect?)",
+   "link": "https://www.facebook.com/groups/1614848349007261/posts/2605665243258895/",
+   "testo": "Ciao Jacopo, Home Assistant gira su un mini pc Lenovo M92p Tiny, quello da 64 euro, installato in Docker. Niente Green né Raspberry. Le telecamere sono cinque LSC Smart Connect da interno, che vanno su Tuya, e una Imou fuori. Da fuori casa ci entro con Tailscale, non con il cloud di Home Assistant. Per prese e consumi uso degli Shelly in wifi."
   }
  ]
 }
