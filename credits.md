@@ -45,6 +45,14 @@ Nessuna immagine presa da Amazon. Nessuna immagine generata.
 | post-01gen-pane-ribollita.jpg | pane a fette su tagliere | Pexels 33534834, https://www.pexels.com/photo/rustic-sourdough-bread-on-wooden-board-33534834/ |
 | post-02gen-cestino-frutta.jpg | cestino di frutta | Pexels 10323025, https://www.pexels.com/photo/fruits-on-brown-woven-basket-10323025/ |
 | post-02gen-luce-prima.jpg | candela e libri antichi | Pexels 16827795, https://www.pexels.com/photo/old-books-on-the-table-reading-by-candlelight-magnifier-16827795/ |
+| post-03gen-server-vecchio-pc.jpg | retro di un PC con cavi (luce viola della ventola attenuata) | Pexels 6804098, https://www.pexels.com/photo/close-up-photo-of-a-desktop-computer-6804098/ |
+| post-03gen-risotto-radicchio-asiago.jpg | cespi di radicchio | Pexels 2539419, https://www.pexels.com/photo/multicolored-lettuce-heads-lot-2539419/ |
+| post-04gen-mesi-di-cassa.jpg | tavolo vuoto in un locale | Pexels 10511434, https://www.pexels.com/photo/empty-seats-inside-a-restaurant-10511434/ |
+| post-04gen-svuota-frigo.jpg | verdure su un tavolo di legno | Pexels 5085397, https://www.pexels.com/photo/various-ingredients-on-a-wooden-table-5085397/ |
+| post-05gen-primo-turno.jpg | scintille di saldatura | Pexels 37517098, https://www.pexels.com/photo/close-up-of-industrial-welding-sparks-37517098/ |
+| post-05gen-festa-contatore.jpg | lavastoviglie carica (marchio rimosso) | Pexels 5018049, https://www.pexels.com/photo/dishwares-on-a-dishwasher-rack-5018049/ |
+| post-06gen-cinta-senese.jpg | prosciutti e salumi appesi | Pexels 18716767, https://www.pexels.com/photo/bags-hanging-on-metal-hooks-18716767/ |
+| post-06gen-bassano-1859.jpg | Ponte Vecchio di Bassano del Grappa (colori attenuati) | Pexels 33265332, https://www.pexels.com/photo/historic-ponte-vecchio-bridge-in-bassano-del-grappa-33265332/ |
 
 Foto di stock Pexels: Licenza Pexels (https://www.pexels.com/license/), uso commerciale gratuito, attribuzione non obbligatoria. Scelte senza persone riconoscibili e senza marchi in primo piano. Autori: vedi la pagina di ogni foto.
 
